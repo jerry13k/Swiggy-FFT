@@ -1,0 +1,21 @@
+[
+  {
+    "id": "universal",
+    "canonicalName": "Universal",
+    "rawNames": [
+      "Universal"
+    ],
+    "category": "restaurant",
+    "mentions": 1,
+    "memberCount": 1,
+    "quotes": [
+      {
+        "text": "Noodles at universal",
+        "date": "2026-08-05",
+        "memberAlias": "Member 14"
+      }
+    ],
+    "candidates": [],
+    "reason": "No matching food amenity found in Jamshedpur bounds"
+  }
+]

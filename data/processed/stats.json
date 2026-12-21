@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-21T19:32:55.775Z",
+  "messagesParsed": 749,
+  "messagesSentToLlm": 0,
+  "mentionsExtracted": 77,
+  "jsrMentions": 77,
+  "placesResolved": 44,
+  "placesUnresolved": 1,
+  "placesIgnored": 0,
+  "llmProvider": "gemini",
+  "llmModel": "manual-extract (LLM skipped)",
+  "llmCallsMade": 0,
+  "llmCacheHits": 0,
+  "dateOrderDetected": "MM/DD"
+}

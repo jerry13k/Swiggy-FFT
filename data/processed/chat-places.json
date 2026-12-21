@@ -1,0 +1,2311 @@
+[
+  {
+    "id": "guild-45",
+    "name": "Guild 45",
+    "area": "Contractors Area, Bistupur",
+    "category": "restaurant",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "Shaswat Building, Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 7,
+    "memberCount": 6,
+    "sentiment": {
+      "pos": 6,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-07",
+    "groupFavourite": true,
+    "dishes": [
+      {
+        "name": "Pizza",
+        "veg": "unknown",
+        "mentions": 2,
+        "sentiment": {
+          "pos": 2,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Butter Chicken Pizza",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Cream Cheese Dumplings",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Dosa Tacos",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Honey Glazed Pork Belly",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Manchow Soup",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Pan Seared Gyoza",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "White Sauce Pasta",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 111",
+        "text": "Guild 45 is decent",
+        "date": "2026-12-07",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 201",
+        "text": "Guild akele akele😂👀",
+        "date": "2026-12-07",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 14",
+        "text": "Guild has deconstructed version which is decent",
+        "date": "2026-10-28",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Guild has great pizza, Little Italy also.",
+        "date": "2026-09-12",
+        "sentiment": "pos",
+        "dishes": [
+          "Pizza"
+        ]
+      },
+      {
+        "memberAlias": "Member 4",
+        "text": "for good innovative dishes visit guild 45",
+        "date": "2026-08-05",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Mint, mocha, guild, browntown, chocolate room, moon These are all good restaurants",
+        "date": "2026-08-05",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 66",
+        "text": "Lion’s Pride - butter garlic prawns, honey lemon chicken Moon - skillet cookie, other food also amazing Tonik - mango beer Guild - cream cheese dumplings, pizzas",
+        "date": "2026-08-05",
+        "sentiment": "pos",
+        "dishes": [
+          "Cream Cheese Dumplings",
+          "Pizza"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "browntown",
+    "name": "Browntown",
+    "area": "Bistupur",
+    "category": "cafe",
+    "lat": 22.796038,
+    "lng": 86.183967,
+    "address": "K Road, Bistupur, Jamshedpur 831001",
+    "mentions": 5,
+    "memberCount": 5,
+    "sentiment": {
+      "pos": 1,
+      "neu": 4,
+      "neg": 0
+    },
+    "lastMentioned": "2026-10-23",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Affogato",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Avo Toast",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Chicken Popcorn",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Chola Kulcha",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Ema Datshi",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Falafel Hummus Platter",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Galouti Tart",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Palak Patta Chaat",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Sushi",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Thai Green Curry",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 11",
+        "text": "Brown Town",
+        "date": "2026-08-28",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 7",
+        "text": "Browntown ke saamne",
+        "date": "2026-08-09",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Mint, mocha, guild, browntown, chocolate room, moon These are all good restaurants",
+        "date": "2026-08-05",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 66",
+        "text": "Go to BROWNTOWN (Ema datshi Affogato Thai green curry Palak patta chaat Avo toast Falfal humus platter Chola kulcha)",
+        "date": "2026-08-05",
+        "sentiment": "neu",
+        "dishes": [
+          "Ema Datshi",
+          "Affogato",
+          "Thai Green Curry",
+          "Palak Patta Chaat",
+          "Avo Toast",
+          "Falafel Hummus Platter",
+          "Chola Kulcha"
+        ]
+      },
+      {
+        "memberAlias": "Member 41",
+        "text": "Browntown",
+        "date": "2026-07-25",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "mint-kitchen",
+    "name": "Mint Kitchen",
+    "area": "SNP Area, Sakchi",
+    "category": "restaurant",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "Thakur Bari Road, SNP Area, Ambagan, Sakchi, Jamshedpur 831001",
+    "mentions": 4,
+    "memberCount": 4,
+    "sentiment": {
+      "pos": 2,
+      "neu": 2,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-15",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 125",
+        "text": "Mint Kitchen my beloved 😋",
+        "date": "2026-12-15",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 209",
+        "text": "Mint 🥹",
+        "date": "2026-11-07",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Mint, mocha, guild, browntown, chocolate room, moon These are all good restaurants",
+        "date": "2026-08-05",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 20",
+        "text": "Mint Kitchen",
+        "date": "2026-08-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "mocha",
+    "name": "Mocha",
+    "area": "Contractors Area, Bistupur",
+    "category": "cafe",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 4,
+    "memberCount": 3,
+    "sentiment": {
+      "pos": 2,
+      "neu": 2,
+      "neg": 0
+    },
+    "lastMentioned": "2026-11-27",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Amritsari Kulcha",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Boss Style Spaghetti",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Burger",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Dragon Cigar",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Fish and Chips",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Pasta",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Shish Taouk",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Wild Mushroom Pasta",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 1",
+        "text": "Idk about spicy but mocha has good pasta.",
+        "date": "2026-11-27",
+        "sentiment": "pos",
+        "dishes": [
+          "Pasta"
+        ]
+      },
+      {
+        "memberAlias": "Member 95",
+        "text": "Boss style spaghetti - Mocha",
+        "date": "2026-08-22",
+        "sentiment": "neu",
+        "dishes": [
+          "Boss Style Spaghetti"
+        ]
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Mint, mocha, guild, browntown, chocolate room, moon These are all good restaurants",
+        "date": "2026-08-05",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 4",
+        "text": "for comfort indulges go for Mocha",
+        "date": "2026-08-05",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "chai-break",
+    "name": "Chai Break",
+    "area": "Bistupur",
+    "category": "cafe",
+    "lat": 22.798402,
+    "lng": 86.183841,
+    "address": "Regal Square, Bistupur Main Road, Bistupur, Jamshedpur 831001",
+    "mentions": 3,
+    "memberCount": 3,
+    "sentiment": {
+      "pos": 1,
+      "neu": 2,
+      "neg": 0
+    },
+    "lastMentioned": "2026-11-27",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Arrabiata Pasta",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 215",
+        "text": "Arrabiata pasta from chai break, you can choose how spicy you want it 🤌🏻",
+        "date": "2026-11-27",
+        "sentiment": "pos",
+        "dishes": [
+          "Arrabiata Pasta"
+        ]
+      },
+      {
+        "memberAlias": "Member 4",
+        "text": "for north indian go to Chai Break",
+        "date": "2026-08-05",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 15",
+        "text": "Chai break Moti Mahal Blue diamond",
+        "date": "2026-08-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "moon",
+    "name": "Moon",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.794128,
+    "lng": 86.183442,
+    "address": "Unite Mall, L Road, Bistupur, Jamshedpur 831001",
+    "mentions": 3,
+    "memberCount": 3,
+    "sentiment": {
+      "pos": 2,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-06",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Cream Cheese Dumplings",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Lotus Stem",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Mexican Rice Bowl",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Pesto Pasta",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Skillet Cookie",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 98",
+        "text": "Idk the name. But whatever is right opposite moon 😅",
+        "date": "2026-12-06",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Mint, mocha, guild, browntown, chocolate room, moon These are all good restaurants",
+        "date": "2026-08-05",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 66",
+        "text": "Lion’s Pride - butter garlic prawns, honey lemon chicken Moon - skillet cookie, other food also amazing Tonik - mango beer Guild - cream cheese dumplings, pizzas",
+        "date": "2026-08-05",
+        "sentiment": "pos",
+        "dishes": [
+          "Skillet Cookie"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "shreshtham",
+    "name": "Shreshtham",
+    "area": "Sakchi",
+    "category": "sweet_shop",
+    "lat": 22.805942,
+    "lng": 86.20539,
+    "address": "Tank Road, SNP Area, Sakchi, Jamshedpur 831001",
+    "mentions": 3,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 1,
+      "neu": 2,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-16",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 1",
+        "text": "Shreshtham is the only good ones ik of",
+        "date": "2026-12-16",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 194",
+        "text": "Shreshtham",
+        "date": "2026-10-17",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Srestham",
+        "date": "2026-08-09",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "tan-coffee",
+    "name": "Tan Coffee",
+    "area": "Contractors Area, Bistupur",
+    "category": "cafe",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "43/A, Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 3,
+    "memberCount": 3,
+    "sentiment": {
+      "pos": 0,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-10-23",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Burnt Butter Frappe",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Caramel Burst Frappe",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Chipotle Nachos",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Hell Pepper Burger",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Mushroom Toast",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Nutella Pancakes",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Pancakes",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Paneer Pizza",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Pink Sauce Pasta",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "aami-bangali",
+    "name": "Aami Bangali",
+    "area": "Sonari",
+    "category": "restaurant",
+    "lat": 22.813603,
+    "lng": 86.169304,
+    "address": "B Road, West Layout, Sonari, Jamshedpur 831011",
+    "mentions": 2,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 0,
+      "neu": 2,
+      "neg": 0
+    },
+    "lastMentioned": "2026-07-26",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Fish Fingers",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Fish Kabiraji",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Ilish Sorshe",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Mutton Kosha",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 61",
+        "text": "Ami Bangali mutton kosha",
+        "date": "2026-07-26",
+        "sentiment": "neu",
+        "dishes": [
+          "Mutton Kosha"
+        ]
+      },
+      {
+        "memberAlias": "Member 4",
+        "text": "Aami Bangali * fish fingers * fish kabiraji * Ilish Sorshe",
+        "date": "2026-07-16",
+        "sentiment": "neu",
+        "dishes": [
+          "Fish Fingers",
+          "Fish Kabiraji",
+          "Ilish Sorshe"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "aaoka",
+    "name": "Aaoka",
+    "area": "Contractors Area, Bistupur",
+    "category": "cafe",
+    "lat": 22.794128,
+    "lng": 86.183442,
+    "address": "Kashi Kunj, Road No. 2, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 2,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 1,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-10-28",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "French Fries",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Korean Bun",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Loaded Nachos",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Mushroom Pate Toast",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 108",
+        "text": "Aaoka",
+        "date": "2026-10-28",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 168",
+        "text": "aaoka’s is decent",
+        "date": "2026-10-23",
+        "sentiment": "pos"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "arabian-shawarma",
+    "name": "Arabian Shawarma",
+    "area": "Bistupur",
+    "category": "fast_food",
+    "lat": 22.792923,
+    "lng": 86.186334,
+    "address": "M Road, Bistupur, Jamshedpur 831001",
+    "mentions": 2,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 2,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-07",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Shawarma",
+        "veg": "non_veg",
+        "mentions": 2,
+        "sentiment": {
+          "pos": 0,
+          "neu": 2,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 19",
+        "text": "Arabian Shawarma Bisuptur (Available only on Zomato)",
+        "date": "2026-12-06",
+        "sentiment": "neu",
+        "dishes": [
+          "Shawarma"
+        ]
+      },
+      {
+        "memberAlias": "Member 19",
+        "text": "Arabian Shawarma in Bistupur",
+        "date": "2026-10-11",
+        "sentiment": "neu",
+        "dishes": [
+          "Shawarma"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "chocolate-room",
+    "name": "Chocolate Room",
+    "area": "Contractors Area, Bistupur",
+    "category": "cafe",
+    "lat": 22.794128,
+    "lng": 86.183442,
+    "address": "Road No. 2, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 2,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 1,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 1",
+        "text": "Mint, mocha, guild, browntown, chocolate room, moon These are all good restaurants",
+        "date": "2026-08-05",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 9",
+        "text": "Get out and go to chocolate room",
+        "date": "2026-07-26",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "little-italy",
+    "name": "Little Italy",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "Inner Circle Road, Bistupur, Jamshedpur 831001",
+    "mentions": 2,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 1,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-10-28",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Pizza",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 4",
+        "text": "Little Italy",
+        "date": "2026-10-28",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Guild has great pizza, Little Italy also.",
+        "date": "2026-09-12",
+        "sentiment": "pos",
+        "dishes": [
+          "Pizza"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "mashq",
+    "name": "Mashq",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.792923,
+    "lng": 86.186334,
+    "address": "9 Line, N Road, Bistupur, Jamshedpur 831001",
+    "mentions": 2,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 1,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-07-30",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Nahari",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 68",
+        "text": "Mashq, good food, no alcohol tho",
+        "date": "2026-07-30",
+        "sentiment": "pos"
+      },
+      {
+        "memberAlias": "Member 7",
+        "text": "Mashq nahari",
+        "date": "2026-07-26",
+        "sentiment": "neu",
+        "dishes": [
+          "Nahari"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "moti-mahal",
+    "name": "Moti Mahal",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.797989,
+    "lng": 86.184459,
+    "address": "Crystal Square, Kharkai Link Road, Bistupur, Jamshedpur 831001",
+    "mentions": 2,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 0,
+      "neu": 2,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Chicken Tikka Biryani",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 7",
+        "text": "Chicken tikka biryani in Moti Mahal",
+        "date": "2026-08-05",
+        "sentiment": "neu",
+        "dishes": [
+          "Chicken Tikka Biryani"
+        ]
+      },
+      {
+        "memberAlias": "Member 15",
+        "text": "Chai break Moti Mahal Blue diamond",
+        "date": "2026-08-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "pumpkin",
+    "name": "Pumpkin",
+    "area": "SNP Area, Sakchi",
+    "category": "cafe",
+    "lat": 22.809241,
+    "lng": 86.204196,
+    "address": "Plot 148A, Dhalbhum Road, SNP Area, Ambagan, Sakchi, Jamshedpur 831001",
+    "mentions": 2,
+    "memberCount": 2,
+    "sentiment": {
+      "pos": 1,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-19",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Chilli Paneer",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Cinnamon Sugar French Toast",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Honey Chilli Potato",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Khao Suey",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Minty Melon Crush",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Peri Peri Wedges",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Schezwan Bao",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Tacos",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Truffle Wedges",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 220",
+        "text": "Pumpkkin",
+        "date": "2026-12-15",
+        "sentiment": "neu"
+      },
+      {
+        "memberAlias": "Member 1",
+        "text": "Pumpkin 🔥✨",
+        "date": "2026-10-28",
+        "sentiment": "pos"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "all-that-bakes",
+    "name": "All That Bakes",
+    "area": "Contractors Area, Bistupur",
+    "category": "bakery",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-10-28",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Tiramisu",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 147",
+        "text": "All that bakes has decent tiramisu",
+        "date": "2026-10-28",
+        "sentiment": "pos",
+        "dishes": [
+          "Tiramisu"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "anand",
+    "name": "Anand",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.79606,
+    "lng": 86.183276,
+    "address": "7, J Road, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-12",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 114",
+        "text": "U can order from Anand Dasprakash Udipi",
+        "date": "2026-08-12",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "apna-shawarma",
+    "name": "Apna Shawarma",
+    "area": "Sakchi",
+    "category": "fast_food",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "Near JNAC Office, Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-06",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Shawarma",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 220",
+        "text": "Apna Shawarma, in Sakchi",
+        "date": "2026-12-06",
+        "sentiment": "neu",
+        "dishes": [
+          "Shawarma"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "banjara",
+    "name": "Banjara",
+    "area": "Sonari",
+    "category": "restaurant",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-15",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 209",
+        "text": "Banjara, Kadhi patta",
+        "date": "2026-12-15",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "bikkgane-biryani",
+    "name": "Bikkgane Biryani",
+    "area": "Sakchi",
+    "category": "cloud_kitchen",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "Thakur Bari Road, SNP Area, Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 76",
+        "text": "Bikkgane if ordering in",
+        "date": "2026-08-05",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "biryani-by-kilo",
+    "name": "Biryani By Kilo",
+    "area": "Sakchi",
+    "category": "cloud_kitchen",
+    "lat": 22.771019,
+    "lng": 86.200628,
+    "address": "Kalimati Road, Hirasingh Bagan, Kasidih, Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 4",
+        "text": "biriyani by kilo",
+        "date": "2026-08-05",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "blue-diamond",
+    "name": "Blue Diamond",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.797989,
+    "lng": 86.184459,
+    "address": "Crystal Square, Kharkai Link Road, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-01",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 15",
+        "text": "Chai break Moti Mahal Blue diamond",
+        "date": "2026-08-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "bottles",
+    "name": "Bottles",
+    "area": "Contractors Area, Bistupur",
+    "category": "pub",
+    "lat": 22.799991,
+    "lng": 86.17693,
+    "address": "Inner Circle Road, opposite Tata Football Academy, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-07-30",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 67",
+        "text": "Bottles",
+        "date": "2026-07-30",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "brothers-chaap",
+    "name": "Brothers Chaap",
+    "area": "Sakchi",
+    "category": "restaurant",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-11-07",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Chaap",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 1",
+        "text": "Go to Brothers chaap in sakchi. North Indian >>",
+        "date": "2026-11-07",
+        "sentiment": "pos",
+        "dishes": [
+          "Chaap"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "cava-by-ganga-regency",
+    "name": "Cava by Ganga Regency",
+    "area": "Sakchi",
+    "category": "cafe",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "Hotel Ganga Regency, 171 New Baradwari, Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-09-28",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Mushroom Soup",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "chappan-bhog",
+    "name": "Chappan Bhog",
+    "area": "Bistupur",
+    "category": "sweet_shop",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "Bistupur Main Road, Near Power House, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-16",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 69",
+        "text": "Dosa vala thela near Chappan Bhog",
+        "date": "2026-12-16",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "dasprakash",
+    "name": "Dasprakash",
+    "area": "South Park, Bistupur",
+    "category": "restaurant",
+    "lat": 22.791148,
+    "lng": 86.17856,
+    "address": "South Park, O Road, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-12",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 114",
+        "text": "U can order from Anand Dasprakash Udipi",
+        "date": "2026-08-12",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "ganga-regency",
+    "name": "Ganga Regency",
+    "area": "Sakchi",
+    "category": "restaurant",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "171, Kasidih New Layout, New Baradwari, Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-01",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 78",
+        "text": "Ganga regency",
+        "date": "2026-08-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "hana",
+    "name": "Hana",
+    "area": "Circuit House Area",
+    "category": "restaurant",
+    "lat": 22.792161,
+    "lng": 86.180469,
+    "address": "House No. 7, Road No. 10, CH Area, Northern Town, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-11-27",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "BBQ Chicken Skewers",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "kadhi-patta",
+    "name": "Kadhi Patta",
+    "area": "Sakchi",
+    "category": "restaurant",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-15",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 209",
+        "text": "Banjara, Kadhi patta",
+        "date": "2026-12-15",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "lions-pride",
+    "name": "Lion's Pride",
+    "area": "Contractors Area, Bistupur",
+    "category": "pub",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "Krishna Kunj, Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Butter Garlic Prawns",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      },
+      {
+        "name": "Honey Lemon Chicken",
+        "veg": "non_veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 66",
+        "text": "Lion’s Pride - butter garlic prawns, honey lemon chicken Moon - skillet cookie, other food also amazing Tonik - mango beer Guild - cream cheese dumplings, pizzas",
+        "date": "2026-08-05",
+        "sentiment": "pos",
+        "dishes": [
+          "Butter Garlic Prawns",
+          "Honey Lemon Chicken"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "mahakal-chai",
+    "name": "Mahakal Chai",
+    "area": "Bistupur",
+    "category": "street_food",
+    "lat": 22.792923,
+    "lng": 86.186334,
+    "address": "25, M Road, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Chai",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 20",
+        "text": "only thing you’d have udhar was Mahakal chai 😂",
+        "date": "2026-08-05",
+        "sentiment": "neu",
+        "dishes": [
+          "Chai"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "nom-nom-wok",
+    "name": "Nom Nom Wok",
+    "area": "Sonari",
+    "category": "restaurant",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-07-25",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 42",
+        "text": "Nom nom wok, it's pretty affordable",
+        "date": "2026-07-25",
+        "sentiment": "pos"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "novelty",
+    "name": "Novelty",
+    "category": "restaurant",
+    "lat": 22.7949922,
+    "lng": 86.1834678,
+    "address": "Novelty Restaurant, K Road, Jamshedpur, Jharkhand, 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 58",
+        "text": "OG Novelty",
+        "date": "2026-08-05",
+        "sentiment": "neu"
+      }
+    ],
+    "osm": {
+      "type": "node",
+      "id": 1274361411
+    },
+    "locationSource": "photon",
+    "pinned": true
+  },
+  {
+    "id": "panjab-warga",
+    "name": "Panjab Warga",
+    "area": "Kadma",
+    "category": "restaurant",
+    "lat": 22.809865,
+    "lng": 86.165356,
+    "address": "Balbir Tower, New Rani Kudar, Kadma, Jamshedpur 831005",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-01",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 19",
+        "text": "Panjab Warga",
+        "date": "2026-08-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "pind-balluchi",
+    "name": "Pind Balluchi",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.784798,
+    "lng": 86.179359,
+    "address": "P&M Hi-Tech City Center Mall, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-01",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 1",
+        "text": "Pind Balluchi, PNM Mall",
+        "date": "2026-08-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "shaligram-sweets",
+    "name": "Shaligram Sweets",
+    "category": "sweet_shop",
+    "lat": 22.7924399,
+    "lng": 86.1815403,
+    "address": "shaligram sweets, N Road, jamshedpur, Jharkhand, 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-10-17",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 195",
+        "text": "+ Shaligram sweets",
+        "date": "2026-10-17",
+        "sentiment": "neu"
+      }
+    ],
+    "osm": {
+      "type": "node",
+      "id": 3681630933
+    },
+    "locationSource": "photon",
+    "pinned": true
+  },
+  {
+    "id": "shiv-shambu",
+    "name": "Shiv Shambu",
+    "area": "Sakchi",
+    "category": "street_food",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "address": "Ambagan, Sakchi, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-09",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 97",
+        "text": "Shiv shambu opposite waffle affair sakchi One of the best in jsr",
+        "date": "2026-08-09",
+        "sentiment": "pos"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "starbucks",
+    "name": "Starbucks",
+    "area": "Kadma",
+    "category": "cafe",
+    "lat": 22.798334,
+    "lng": 86.172389,
+    "address": "Narayan Kripa, Inner Circle Road, Kadma, Jamshedpur 831005",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-10-28",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 156",
+        "text": "starbucks",
+        "date": "2026-10-28",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "sukh-sagar",
+    "name": "Sukh Sagar",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.79606,
+    "lng": 86.183276,
+    "address": "Pratap Tower, J Road, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-15",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Thali",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 89",
+        "text": "sukh sagar sakchi for a thali is nice",
+        "date": "2026-08-15",
+        "sentiment": "pos",
+        "dishes": [
+          "Thali"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "tonik",
+    "name": "Tonik",
+    "area": "Sonari",
+    "category": "pub",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Mango Beer",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 1,
+          "neu": 0,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 66",
+        "text": "Lion’s Pride - butter garlic prawns, honey lemon chicken Moon - skillet cookie, other food also amazing Tonik - mango beer Guild - cream cheese dumplings, pizzas",
+        "date": "2026-08-05",
+        "sentiment": "pos",
+        "dishes": [
+          "Mango Beer"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "udipi",
+    "name": "Udipi",
+    "area": "Sonari",
+    "category": "restaurant",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-12",
+    "groupFavourite": false,
+    "dishes": [],
+    "reviews": [
+      {
+        "memberAlias": "Member 114",
+        "text": "U can order from Anand Dasprakash Udipi",
+        "date": "2026-08-12",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "umami",
+    "name": "Umami",
+    "area": "Bistupur",
+    "category": "restaurant",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "address": "Ramada by Wyndham, Bistupur, Jamshedpur 831001",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-12-01",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Dahi Ke Kebab",
+        "veg": "veg",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 209",
+        "text": "Umami veg reccs plzzz",
+        "date": "2026-12-01",
+        "sentiment": "neu"
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": true
+  },
+  {
+    "id": "universal",
+    "name": "Universal",
+    "category": "restaurant",
+    "lat": null,
+    "lng": null,
+    "address": "Jamshedpur (pin pending)",
+    "mentions": 1,
+    "memberCount": 1,
+    "sentiment": {
+      "pos": 0,
+      "neu": 1,
+      "neg": 0
+    },
+    "lastMentioned": "2026-08-05",
+    "groupFavourite": false,
+    "dishes": [
+      {
+        "name": "Noodles",
+        "veg": "unknown",
+        "mentions": 1,
+        "sentiment": {
+          "pos": 0,
+          "neu": 1,
+          "neg": 0
+        }
+      }
+    ],
+    "reviews": [
+      {
+        "memberAlias": "Member 14",
+        "text": "Noodles at universal",
+        "date": "2026-08-05",
+        "sentiment": "neu",
+        "dishes": [
+          "Noodles"
+        ]
+      }
+    ],
+    "locationSource": "manual",
+    "pinned": false
+  }
+]

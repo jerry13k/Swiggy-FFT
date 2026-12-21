@@ -1,0 +1,346 @@
+{
+  "Guild 45": {
+    "name": "Guild 45",
+    "area": "Contractors Area, Bistupur",
+    "address": "Shaswat Building, Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Browntown": {
+    "name": "Browntown",
+    "area": "Bistupur",
+    "address": "K Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.796038,
+    "lng": 86.183967,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Mocha": {
+    "name": "Mocha",
+    "area": "Contractors Area, Bistupur",
+    "address": "Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Tan Coffee": {
+    "name": "Tan Coffee",
+    "area": "Contractors Area, Bistupur",
+    "address": "43/A, Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Aaoka": {
+    "name": "Aaoka",
+    "area": "Contractors Area, Bistupur",
+    "address": "Kashi Kunj, Road No. 2, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.794128,
+    "lng": 86.183442,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Pumpkin": {
+    "name": "Pumpkin",
+    "area": "SNP Area, Sakchi",
+    "address": "Plot 148A, Dhalbhum Road, SNP Area, Ambagan, Sakchi, Jamshedpur 831001",
+    "lat": 22.809241,
+    "lng": 86.204196,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Moon": {
+    "name": "Moon",
+    "area": "Bistupur",
+    "address": "Unite Mall, L Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.794128,
+    "lng": 86.183442,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Mint Kitchen": {
+    "name": "Mint Kitchen",
+    "area": "SNP Area, Sakchi",
+    "address": "Thakur Bari Road, SNP Area, Ambagan, Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Chai Break": {
+    "name": "Chai Break",
+    "area": "Bistupur",
+    "address": "Regal Square, Bistupur Main Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.798402,
+    "lng": 86.183841,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Moti Mahal": {
+    "name": "Moti Mahal",
+    "area": "Bistupur",
+    "address": "Crystal Square, Kharkai Link Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.797989,
+    "lng": 86.184459,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Blue Diamond": {
+    "name": "Blue Diamond",
+    "area": "Bistupur",
+    "address": "Crystal Square, Kharkai Link Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.797989,
+    "lng": 86.184459,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Aami Bangali": {
+    "name": "Aami Bangali",
+    "area": "Sonari",
+    "address": "B Road, West Layout, Sonari, Jamshedpur 831011",
+    "lat": 22.813603,
+    "lng": 86.169304,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Mashq": {
+    "name": "Mashq",
+    "area": "Bistupur",
+    "address": "9 Line, N Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.792923,
+    "lng": 86.186334,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Panjab Warga": {
+    "name": "Panjab Warga",
+    "area": "Kadma",
+    "address": "Balbir Tower, New Rani Kudar, Kadma, Jamshedpur 831005",
+    "lat": 22.809865,
+    "lng": 86.165356,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Pind Balluchi": {
+    "name": "Pind Balluchi",
+    "area": "Bistupur",
+    "address": "P&M Hi-Tech City Center Mall, Bistupur, Jamshedpur 831001",
+    "lat": 22.784798,
+    "lng": 86.179359,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Ganga Regency": {
+    "name": "Ganga Regency",
+    "area": "Sakchi",
+    "address": "171, Kasidih New Layout, New Baradwari, Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Cava by Ganga Regency": {
+    "name": "Cava by Ganga Regency",
+    "area": "Sakchi",
+    "address": "Hotel Ganga Regency, 171 New Baradwari, Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Biryani By Kilo": {
+    "name": "Biryani By Kilo",
+    "area": "Sakchi",
+    "address": "Kalimati Road, Hirasingh Bagan, Kasidih, Sakchi, Jamshedpur 831001",
+    "lat": 22.771019,
+    "lng": 86.200628,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Bikkgane Biryani": {
+    "name": "Bikkgane Biryani",
+    "area": "Sakchi",
+    "address": "Thakur Bari Road, SNP Area, Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Chocolate Room": {
+    "name": "Chocolate Room",
+    "area": "Contractors Area, Bistupur",
+    "address": "Road No. 2, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.794128,
+    "lng": 86.183442,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Lion's Pride": {
+    "name": "Lion's Pride",
+    "area": "Contractors Area, Bistupur",
+    "address": "Krishna Kunj, Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Little Italy": {
+    "name": "Little Italy",
+    "area": "Bistupur",
+    "address": "Inner Circle Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Shreshtham": {
+    "name": "Shreshtham",
+    "area": "Sakchi",
+    "address": "Tank Road, SNP Area, Sakchi, Jamshedpur 831001",
+    "lat": 22.805942,
+    "lng": 86.20539,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Chappan Bhog": {
+    "name": "Chappan Bhog",
+    "area": "Bistupur",
+    "address": "Bistupur Main Road, Near Power House, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Shiv Shambu": {
+    "name": "Shiv Shambu",
+    "area": "Sakchi",
+    "address": "Ambagan, Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Sukh Sagar": {
+    "name": "Sukh Sagar",
+    "area": "Bistupur",
+    "address": "Pratap Tower, J Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.79606,
+    "lng": 86.183276,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Anand": {
+    "name": "Anand",
+    "area": "Bistupur",
+    "address": "7, J Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.79606,
+    "lng": 86.183276,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Dasprakash": {
+    "name": "Dasprakash",
+    "area": "South Park, Bistupur",
+    "address": "South Park, O Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.791148,
+    "lng": 86.17856,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Mahakal Chai": {
+    "name": "Mahakal Chai",
+    "area": "Bistupur",
+    "address": "25, M Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.792923,
+    "lng": 86.186334,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Arabian Shawarma": {
+    "name": "Arabian Shawarma",
+    "area": "Bistupur",
+    "address": "M Road, Bistupur, Jamshedpur 831001",
+    "lat": 22.792923,
+    "lng": 86.186334,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Apna Shawarma": {
+    "name": "Apna Shawarma",
+    "area": "Sakchi",
+    "address": "Near JNAC Office, Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Shawarmajaan": {
+    "name": "Shawarmajaan",
+    "area": "Contractors Area, Bistupur",
+    "address": "Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.794128,
+    "lng": 86.183442,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Brothers Chaap": {
+    "name": "Brothers Chaap",
+    "area": "Sakchi",
+    "address": "Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "All That Bakes": {
+    "name": "All That Bakes",
+    "area": "Contractors Area, Bistupur",
+    "address": "Inner Circle Road, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Starbucks": {
+    "name": "Starbucks",
+    "area": "Kadma",
+    "address": "Narayan Kripa, Inner Circle Road, Kadma, Jamshedpur 831005",
+    "lat": 22.798334,
+    "lng": 86.172389,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Kadhi Patta": {
+    "name": "Kadhi Patta",
+    "area": "Sakchi",
+    "address": "Sakchi, Jamshedpur 831001",
+    "lat": 22.805628,
+    "lng": 86.208609,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Bottles": {
+    "name": "Bottles",
+    "area": "Contractors Area, Bistupur",
+    "address": "Inner Circle Road, opposite Tata Football Academy, Contractors Area, Bistupur, Jamshedpur 831001",
+    "lat": 22.799991,
+    "lng": 86.17693,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Hana": {
+    "name": "Hana",
+    "area": "Circuit House Area",
+    "address": "House No. 7, Road No. 10, CH Area, Northern Town, Jamshedpur 831001",
+    "lat": 22.792161,
+    "lng": 86.180469,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Umami": {
+    "name": "Umami",
+    "area": "Bistupur",
+    "address": "Ramada by Wyndham, Bistupur, Jamshedpur 831001",
+    "lat": 22.799122,
+    "lng": 86.185,
+    "updatedAt": "2026-12-21T18:55:31.415Z"
+  },
+  "Nom Nom Wok": {
+    "name": "Nom Nom Wok",
+    "area": "Sonari",
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "updatedAt": "2026-12-21T18:56:27.901Z"
+  },
+  "Tonik": {
+    "name": "Tonik",
+    "area": "Sonari",
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "updatedAt": "2026-12-21T18:56:27.901Z"
+  },
+  "Udipi": {
+    "name": "Udipi",
+    "area": "Sonari",
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "updatedAt": "2026-12-21T18:56:27.901Z"
+  },
+  "Banjara": {
+    "name": "Banjara",
+    "area": "Sonari",
+    "address": "Bindal Mall, Marine Drive Road, Ashiana Gardens, Sonari, Jamshedpur 831011",
+    "lat": 22.828657,
+    "lng": 86.177388,
+    "updatedAt": "2026-12-21T18:56:27.901Z"
+  }
+}

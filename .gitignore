@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies & build output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Private / raw / cached data (NEVER commit chat exports, aliases, or API caches)
+data/raw/
+data/private/
+data/cache/
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+.vercel/
