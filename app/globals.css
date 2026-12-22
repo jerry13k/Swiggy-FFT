@@ -38,6 +38,11 @@
 }
 
 /* Subtle thin scrollbars for side panel */
+.fexi-scroll {
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
 .fexi-scroll::-webkit-scrollbar {
   width: 6px;
   height: 6px;

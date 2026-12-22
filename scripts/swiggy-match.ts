@@ -131,6 +131,7 @@ async function main() {
   const doLogin = args.has("--login");
   const doDiscover = args.has("--discover");
   const includeQueue = args.has("--include-queue");
+  const refreshFood = args.has("--refresh-food");
 
   const centerLat = Number(process.env.CITY_CENTER_LAT || DEFAULT_CITY_CENTER_LAT);
   const centerLng = Number(process.env.CITY_CENTER_LNG || DEFAULT_CITY_CENTER_LNG);
@@ -261,7 +262,13 @@ async function main() {
       const entry = matchesByPlace.get(place.id)!;
 
       try {
-        const res = await foodSession.searchRestaurants(place.name, lat, lng);
+        const res = await foodSession.searchRestaurants(
+          place.name,
+          lat,
+          lng,
+          undefined,
+          refreshFood ? { bypassCache: true } : undefined,
+        );
         const candidates = (res.restaurants ?? []).map(normalizeFoodCandidate);
         const decision = evaluateCandidates(place, candidates, hasOwnCoords);
 

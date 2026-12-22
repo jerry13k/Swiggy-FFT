@@ -31,6 +31,7 @@ interface MapViewProps {
   onPickOrigin: (coords: { lat: number; lng: number }) => void;
   origin: { lat: number; lng: number; label: string } | null;
   route: RouteResponse | null;
+  mobileBottomOffsetPx?: number;
 }
 
 const CATEGORY_COLOR_EXPRESSION = [
@@ -159,12 +160,22 @@ export function MapView({
   onPickOrigin,
   origin,
   route,
+  mobileBottomOffsetPx = 216,
 }: MapViewProps) {
   const mapRef = useRef<MapRef | null>(null);
   const hasFittedInitial = useRef(false);
   const lastPannedPlaceId = useRef<string | null>(null);
   const [mapLoaded, setMapLoaded] = useState(false);
   const [cursor, setCursor] = useState<string>("grab");
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 767px)");
+    const update = () => setIsMobile(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
 
   const pinnedPlaces = useMemo(
     () => places.filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lng)),
@@ -278,17 +289,28 @@ export function MapView({
     }
 
     if (pinnedPlaces.length === 1) {
-      map.easeTo({ center: [minLng, minLat], zoom: 15, duration: 500 });
+      map.easeTo({
+        center: [minLng, minLat],
+        zoom: 15,
+        duration: 500,
+        padding: isMobile ? { top: 48, bottom: mobileBottomOffsetPx, left: 24, right: 24 } : 0,
+      });
     } else {
       map.fitBounds(
         [
           [minLng, minLat],
           [maxLng, maxLat],
         ],
-        { padding: { top: 64, bottom: 80, left: 64, right: 64 }, maxZoom: 15, duration: 600 },
+        {
+          padding: isMobile
+            ? { top: 56, bottom: mobileBottomOffsetPx + 20, left: 32, right: 48 }
+            : { top: 64, bottom: 80, left: 64, right: 64 },
+          maxZoom: 15,
+          duration: 600,
+        },
       );
     }
-  }, [pinnedPlaces]);
+  }, [pinnedPlaces, isMobile, mobileBottomOffsetPx]);
 
   // Fit bounds once on load when places exist (skip if user already selected a place via URL)
   useEffect(() => {
@@ -327,9 +349,12 @@ export function MapView({
         zoom: Math.max(map.getZoom(), 15.6),
         duration: 650,
         essential: true,
+        padding: isMobile
+          ? { top: 56, bottom: Math.round(window.innerHeight * 0.48), left: 20, right: 20 }
+          : { top: 40, bottom: 40, left: 40, right: 40 },
       });
     });
-  }, [mapLoaded, selectedPlaceId, selectedPlaceObj]);
+  }, [mapLoaded, selectedPlaceId, selectedPlaceObj, isMobile]);
 
   // Fit bounds to route when a route loads
   useEffect(() => {
@@ -355,10 +380,16 @@ export function MapView({
           [minLng, minLat],
           [maxLng, maxLat],
         ],
-        { padding: 72, maxZoom: 16, duration: 600 },
+        {
+          padding: isMobile
+            ? { top: 64, bottom: Math.round(window.innerHeight * 0.48) + 16, left: 32, right: 48 }
+            : 72,
+          maxZoom: 16,
+          duration: 600,
+        },
       );
     }
-  }, [route]);
+  }, [route, isMobile]);
 
   const handleClick = useCallback(
     async (e: MapLayerMouseEvent) => {
@@ -447,8 +478,8 @@ export function MapView({
         <NavigationControl position="top-right" showCompass={false} />
         <GeolocateControl position="top-right" trackUserLocation={false} />
         <AttributionControl
-          position="bottom-right"
-          compact={false}
+          position={isMobile ? "top-left" : "bottom-right"}
+          compact={isMobile}
           customAttribution='Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · Tiles © <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>'
         />
 
@@ -514,7 +545,7 @@ export function MapView({
 
       {/* Crosshair banner when picking start point */}
       {pickingOrigin && (
-        <div className="pointer-events-none absolute top-4 left-1/2 z-20 -translate-x-1/2 rounded-full bg-stone-900 px-4 py-2 text-xs font-semibold text-white shadow-lg">
+        <div className="pointer-events-none absolute top-4 left-1/2 z-20 max-w-[calc(100%-6rem)] -translate-x-1/2 rounded-full bg-stone-900 px-4 py-2 text-center text-xs font-semibold text-white shadow-lg">
           Tap anywhere on the map to set your starting point
         </div>
       )}

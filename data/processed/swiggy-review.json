@@ -1,104 +1,5 @@
 [
   {
-    "placeId": "moon",
-    "placeName": "Moon",
-    "area": "Bistupur",
-    "service": "food",
-    "topCandidates": [
-      {
-        "service": "food",
-        "id": "937830",
-        "name": "Moon Brewery And Restaurant",
-        "cuisines": [
-          "Italian",
-          "Indian",
-          "Chinese",
-          "Pizzas",
-          "Biryani",
-          "Continental",
-          "North Indian",
-          "Kebabs",
-          "Beverages",
-          "Burger"
-        ],
-        "areaName": "Bistupur",
-        "distanceKm": 2.9,
-        "rating": 4.3,
-        "costForTwo": "₹350 for two",
-        "score": 0.697,
-        "reason": "name=0.76, area=1.00, dist=2.90km"
-      },
-      {
-        "service": "food",
-        "id": "777676",
-        "name": "Brunch Italino",
-        "cuisines": [
-          "Bakery",
-          "Desserts"
-        ],
-        "areaName": "Golmuri",
-        "distanceKm": 3,
-        "rating": 4.2,
-        "costForTwo": "₹449 for two",
-        "score": 0.11369230769230766,
-        "reason": "name=0.08, area=0.00, dist=3.00km"
-      },
-      {
-        "service": "food",
-        "id": "470644",
-        "name": "Biggies Burger",
-        "cuisines": [
-          "Burgers",
-          "American",
-          "Fast Food",
-          "Beverages"
-        ],
-        "areaName": "Birsanagar",
-        "distanceKm": 6.9,
-        "rating": 4.3,
-        "costForTwo": "₹300 for two",
-        "score": 0,
-        "reason": "name=0.00, area=0.00, dist=6.90km"
-      }
-    ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
-  },
-  {
-    "placeId": "moon",
-    "placeName": "Moon",
-    "area": "Bistupur",
-    "service": "dineout",
-    "topCandidates": [
-      {
-        "service": "dineout",
-        "id": "878041",
-        "name": "Moon Brewery and Restaurant",
-        "cuisines": [],
-        "areaName": "Bistupur",
-        "locality": "Bistupur",
-        "distanceKm": 2.9,
-        "rating": 4.4,
-        "costForTwo": "",
-        "score": 0.697,
-        "reason": "name=0.76, area=1.00, dist=2.90km"
-      },
-      {
-        "service": "dineout",
-        "id": "891444",
-        "name": "Drunken Monkey",
-        "cuisines": [],
-        "areaName": "Sakchi",
-        "locality": "Sakchi",
-        "distanceKm": 0.6,
-        "rating": 4.3,
-        "costForTwo": "",
-        "score": 0.19138461538461538,
-        "reason": "name=0.15, area=0.00, dist=0.60km"
-      }
-    ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
-  },
-  {
     "placeId": "shreshtham",
     "placeName": "Shreshtham",
     "area": "Sakchi",
@@ -117,11 +18,11 @@
           "Hot Chips"
         ],
         "areaName": "Mango",
-        "distanceKm": 2.4,
+        "distanceKm": 2.2,
         "rating": 4.5,
         "costForTwo": "₹200 for two",
         "score": 0.63,
-        "reason": "name=0.81, area=0.00, dist=2.40km"
+        "reason": "name=0.81, area=0.00, dist=2.20km"
       },
       {
         "service": "food",
@@ -131,14 +32,14 @@
           "Sweets"
         ],
         "areaName": "Mango",
-        "distanceKm": 5.9,
+        "distanceKm": 5,
         "rating": 4.4,
         "costForTwo": "₹100 for two",
-        "score": 0.62,
-        "reason": "name=0.90, area=0.00, dist=5.90km"
+        "score": 0,
+        "reason": "name=0.90, area=0.00, dist=5.00km, REJECTED (> 3km)"
       }
     ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
+    "checkedAt": "2026-12-22T08:00:10.903Z"
   },
   {
     "placeId": "pumpkin",
@@ -156,11 +57,11 @@
           "Pastas"
         ],
         "areaName": "Bistupur",
-        "distanceKm": 0.8,
+        "distanceKm": 0.3,
         "rating": 4.2,
         "costForTwo": "₹399 for two",
-        "score": 0.638,
-        "reason": "name=0.88, area=0.00, dist=0.80km"
+        "score": 0.662,
+        "reason": "name=0.88, area=0.00, dist=0.30km"
       },
       {
         "service": "food",
@@ -173,75 +74,76 @@
           "Continental"
         ],
         "areaName": "Sakchi",
-        "distanceKm": 0.3,
+        "distanceKm": 0.4,
         "rating": 4.5,
         "costForTwo": "₹199 for two",
         "score": 0.44,
-        "reason": "name=0.29, area=1.00, dist=0.30km"
+        "reason": "name=0.29, area=1.00, dist=0.40km"
+      }
+    ],
+    "checkedAt": "2026-12-22T08:00:10.903Z"
+  },
+  {
+    "placeId": "blue-diamond",
+    "placeName": "Blue Diamond",
+    "area": "Bistupur",
+    "service": "food",
+    "topCandidates": [
+      {
+        "service": "food",
+        "id": "732784",
+        "name": "Blue Diamond Restaurant (Ad)",
+        "cuisines": [
+          "Chinese",
+          "Indian"
+        ],
+        "areaName": "Sakchi",
+        "distanceKm": 2.7,
+        "rating": 4.4,
+        "costForTwo": "₹599 for two",
+        "score": 0.696,
+        "reason": "name=0.90, area=0.00, dist=2.70km"
       },
       {
         "service": "food",
-        "id": "97258",
-        "name": "Domino's Pizza",
+        "id": "764008",
+        "name": "Hungry Kya Multi Cuisine Restaurant (Ad)",
         "cuisines": [
-          "Pizzas",
-          "Italian",
-          "Pastas",
-          "Desserts"
+          "Chinese",
+          "Punjabi",
+          "Tandoor",
+          "Biryani",
+          "Nepalese",
+          "Indian",
+          "Maharashtrian",
+          "Beverages",
+          "Kebabs"
         ],
-        "areaName": "Sakchi",
-        "distanceKm": 0.5,
-        "rating": 4.6,
-        "costForTwo": "₹400 for two",
-        "score": 0.3833333333333333,
-        "reason": "name=0.17, area=1.00, dist=0.50km"
-      }
-    ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
-  },
-  {
-    "placeId": "pumpkin",
-    "placeName": "Pumpkin",
-    "area": "SNP Area, Sakchi",
-    "service": "dineout",
-    "topCandidates": [
-      {
-        "service": "dineout",
-        "id": "1315107",
-        "name": "Pumpkkin",
-        "cuisines": [],
-        "areaName": "Sakchi",
-        "locality": "Sakchi",
-        "distanceKm": 0.5,
-        "rating": 4.7,
-        "costForTwo": "",
-        "score": 0.716,
-        "reason": "name=0.88, area=0.33, dist=0.50km"
-      }
-    ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
-  },
-  {
-    "placeId": "dasprakash",
-    "placeName": "Dasprakash",
-    "area": "South Park, Bistupur",
-    "service": "dineout",
-    "topCandidates": [
-      {
-        "service": "dineout",
-        "id": "1249650",
-        "name": "Dasaprakash",
-        "cuisines": [],
         "areaName": "Bistupur",
-        "locality": "Bistupur",
-        "distanceKm": 3.6,
+        "distanceKm": 1.5,
         "rating": 4.3,
-        "costForTwo": "",
-        "score": 0.686,
-        "reason": "name=0.91, area=0.33, dist=3.60km"
+        "costForTwo": "₹400 for two",
+        "score": 0.4042512077294686,
+        "reason": "name=0.17, area=1.00, dist=1.50km"
+      },
+      {
+        "service": "food",
+        "id": "1111886",
+        "name": "Kahawa Cafa (Ad)",
+        "cuisines": [
+          "Chinese",
+          "Burgers",
+          "Cafe"
+        ],
+        "areaName": "Bistupur",
+        "distanceKm": 1.5,
+        "rating": 4,
+        "costForTwo": "₹199 for two",
+        "score": 0.3992592592592592,
+        "reason": "name=0.17, area=1.00, dist=1.50km"
       }
     ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
+    "checkedAt": "2026-12-22T08:00:10.903Z"
   },
   {
     "placeId": "hana",
@@ -259,143 +161,14 @@
           "Thai"
         ],
         "areaName": "Bistupur",
-        "distanceKm": 2.3,
+        "distanceKm": 2.9,
         "rating": 4.6,
         "costForTwo": "₹400 for two",
         "score": 0.686,
-        "reason": "name=1.00, area=0.00, dist=2.30km"
+        "reason": "name=1.00, area=0.00, dist=2.90km"
       }
     ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
-  },
-  {
-    "placeId": "hana",
-    "placeName": "Hana",
-    "area": "Circuit House Area",
-    "service": "dineout",
-    "topCandidates": [
-      {
-        "service": "dineout",
-        "id": "1159590",
-        "name": "Gharelu Khana",
-        "cuisines": [],
-        "areaName": "Purbi Singhbhum",
-        "locality": "Purbi Singhbhum",
-        "distanceKm": 2.9,
-        "rating": 0,
-        "costForTwo": "",
-        "score": 0.531,
-        "reason": "name=0.75, area=0.00, dist=2.90km"
-      },
-      {
-        "service": "dineout",
-        "id": "1095025",
-        "name": "Khana Ba Dosh",
-        "cuisines": [],
-        "areaName": "Bistupur",
-        "locality": "Bistupur",
-        "distanceKm": 3.6,
-        "rating": 0,
-        "costForTwo": "",
-        "score": 0.471,
-        "reason": "name=0.76, area=0.00, dist=3.60km"
-      },
-      {
-        "service": "dineout",
-        "id": "1308529",
-        "name": "Hasapi",
-        "cuisines": [],
-        "areaName": "Sakchi",
-        "locality": "Sakchi",
-        "distanceKm": 1.2,
-        "rating": 4.7,
-        "costForTwo": "",
-        "score": 0.406,
-        "reason": "name=0.50, area=0.00, dist=1.20km"
-      }
-    ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
-  },
-  {
-    "placeId": "panjab-warga",
-    "placeName": "Panjab Warga",
-    "area": "Kadma",
-    "service": "food",
-    "topCandidates": [
-      {
-        "service": "food",
-        "id": "711316",
-        "name": "Panjab Warga Restro Bar",
-        "cuisines": [
-          "Punjabi",
-          "Tandoor"
-        ],
-        "areaName": "Bistupur",
-        "distanceKm": 3.8,
-        "rating": 4.2,
-        "costForTwo": "₹300 for two",
-        "score": 0.689,
-        "reason": "name=1.00, area=0.00, dist=3.80km"
-      },
-      {
-        "service": "food",
-        "id": "683350",
-        "name": "Saffron Mughal Darbar",
-        "cuisines": [
-          "Biryani",
-          "North Indian"
-        ],
-        "areaName": "Sakchhi",
-        "distanceKm": 0.2,
-        "rating": 4.4,
-        "costForTwo": "₹299 for two",
-        "score": 0.3508771929824561,
-        "reason": "name=0.32, area=0.00, dist=0.20km"
-      },
-      {
-        "service": "food",
-        "id": "154840",
-        "name": "Anand",
-        "cuisines": [
-          "South Indian",
-          "Chinese"
-        ],
-        "areaName": "Bistupur",
-        "distanceKm": 3,
-        "rating": 4.5,
-        "costForTwo": "₹299 for two",
-        "score": 0.2612121212121212,
-        "reason": "name=0.27, area=0.00, dist=3.00km"
-      }
-    ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
-  },
-  {
-    "placeId": "tonik",
-    "placeName": "Tonik",
-    "area": "Sonari",
-    "service": "food",
-    "topCandidates": [
-      {
-        "service": "food",
-        "id": "1032325",
-        "name": "Tonik Brewery And Kitchen",
-        "cuisines": [
-          "Chinese",
-          "Biryani",
-          "Continental",
-          "Indian",
-          "Tandoor"
-        ],
-        "areaName": "Sonari",
-        "distanceKm": 4.8,
-        "rating": 4.6,
-        "costForTwo": "₹999 for two",
-        "score": 0.64,
-        "reason": "name=0.78, area=1.00, dist=4.80km"
-      }
-    ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
+    "checkedAt": "2026-12-22T08:00:10.903Z"
   },
   {
     "placeId": "udipi",
@@ -406,7 +179,7 @@
       {
         "service": "food",
         "id": "806358",
-        "name": "Udipi's Upahar",
+        "name": "Udipi's Upahar (Ad)",
         "cuisines": [
           "South Indian",
           "North Indian",
@@ -414,48 +187,82 @@
           "Chinese"
         ],
         "areaName": "Udipi's Upahar",
-        "distanceKm": 4.7,
         "rating": 4.2,
         "costForTwo": "₹250 for two",
-        "score": 0.534,
-        "reason": "name=0.78, area=0.00, dist=4.70km"
+        "score": 0.602,
+        "reason": "name=0.76, area=0.00"
       }
     ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
+    "checkedAt": "2026-12-22T08:00:10.903Z"
   },
   {
-    "placeId": "udipi",
-    "placeName": "Udipi",
-    "area": "Sonari",
+    "placeId": "pumpkin",
+    "placeName": "Pumpkin",
+    "area": "SNP Area, Sakchi",
     "service": "dineout",
     "topCandidates": [
       {
         "service": "dineout",
-        "id": "904656",
-        "name": "Udipi'S Upahar",
+        "id": "1315107",
+        "name": "Pumpkkin",
         "cuisines": [],
-        "areaName": "Sonari",
-        "locality": "Sonari",
-        "distanceKm": 4.3,
-        "rating": 4,
+        "areaName": "Sakchi",
+        "locality": "Sakchi",
+        "distanceKm": 0.2,
+        "rating": 4.7,
         "costForTwo": "",
-        "score": 0.712,
-        "reason": "name=0.78, area=1.00, dist=4.30km"
-      },
+        "score": 0.716,
+        "reason": "name=0.88, area=0.33, dist=0.20km"
+      }
+    ],
+    "checkedAt": "2026-12-22T08:00:10.903Z"
+  },
+  {
+    "placeId": "hana",
+    "placeName": "Hana",
+    "area": "Circuit House Area",
+    "service": "dineout",
+    "topCandidates": [
       {
         "service": "dineout",
-        "id": "1459275",
-        "name": "Udipi's Uphar",
+        "id": "1095025",
+        "name": "Khana Ba Dosh",
         "cuisines": [],
         "areaName": "Bistupur",
         "locality": "Bistupur",
-        "distanceKm": 2.9,
-        "rating": 4,
+        "distanceKm": 0.5,
+        "rating": 0,
         "costForTwo": "",
-        "score": 0.615,
-        "reason": "name=0.79, area=0.00, dist=2.90km"
+        "score": 0.591,
+        "reason": "name=0.76, area=0.00, dist=0.50km"
+      },
+      {
+        "service": "dineout",
+        "id": "1159590",
+        "name": "Gharelu Khana",
+        "cuisines": [],
+        "areaName": "Purbi Singhbhum",
+        "locality": "Purbi Singhbhum",
+        "distanceKm": 6,
+        "rating": 0,
+        "costForTwo": "",
+        "score": 0,
+        "reason": "name=0.75, area=0.00, dist=6.00km, REJECTED (> 3km)"
+      },
+      {
+        "service": "dineout",
+        "id": "1308529",
+        "name": "Hasapi",
+        "cuisines": [],
+        "areaName": "Sakchi",
+        "locality": "Sakchi",
+        "distanceKm": 4.1,
+        "rating": 4.7,
+        "costForTwo": "",
+        "score": 0,
+        "reason": "name=0.50, area=0.00, dist=4.10km, REJECTED (> 3km)"
       }
     ],
-    "checkedAt": "2026-12-21T18:46:27.077Z"
+    "checkedAt": "2026-12-22T08:00:10.903Z"
   }
 ]

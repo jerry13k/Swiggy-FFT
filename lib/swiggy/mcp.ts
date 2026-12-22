@@ -154,8 +154,12 @@ export class SwiggyMcpSession {
     }
   }
 
-  async callTool<T>(toolName: string, args: Record<string, unknown>): Promise<T> {
-    if (this.allowCache) {
+  async callTool<T>(
+    toolName: string,
+    args: Record<string, unknown>,
+    options?: { bypassCache?: boolean },
+  ): Promise<T> {
+    if (this.allowCache && !options?.bypassCache) {
       const cached = readSwiggyCache<T>(this.server, toolName, args);
       if (cached !== null) {
         this.cacheHits++;
@@ -243,10 +247,16 @@ export class SwiggyMcpSession {
     }>("get_addresses", {});
   }
 
-  searchRestaurants(query: string, latitude: number, longitude: number, addressId?: string) {
+  searchRestaurants(
+    query: string,
+    latitude: number,
+    longitude: number,
+    addressId?: string,
+    options?: { bypassCache?: boolean },
+  ) {
     const args: Record<string, unknown> = { query, latitude, longitude };
     if (addressId) args.addressId = addressId;
-    return this.callTool<SwiggyFoodSearchResponse>("search_restaurants", args);
+    return this.callTool<SwiggyFoodSearchResponse>("search_restaurants", args, options);
   }
 
   searchMenu(

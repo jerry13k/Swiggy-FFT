@@ -423,9 +423,10 @@ export function FexiExplorer({
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
+              onFocus={() => setSheetHeight((h) => (h === "collapsed" ? "expanded" : h))}
               placeholder='Search places or dishes (e.g. "biryani", "pasta")'
               aria-label="Search restaurants, cafes, or dishes"
-              className="w-full rounded-xl border border-stone-300 bg-stone-50/70 py-2.5 pr-9 pl-9 text-sm text-stone-900 placeholder:text-stone-400 focus:border-[#E85D04] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#E85D04]/20"
+              className="w-full rounded-xl border border-stone-300 bg-stone-50/70 py-2.5 pr-9 pl-9 text-base md:text-sm text-stone-900 placeholder:text-stone-400 focus:border-[#E85D04] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#E85D04]/20"
             />
             {query && (
               <button
@@ -443,8 +444,14 @@ export function FexiExplorer({
           <div className="mt-2.5 flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
             <button
               type="button"
-              onClick={() => setShowFilters((v) => !v)}
-              className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold transition ${
+              onClick={() => {
+                setShowFilters((v) => {
+                  const next = !v;
+                  if (next) setSheetHeight((h) => (h === "collapsed" ? "half" : h));
+                  return next;
+                });
+              }}
+              className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold transition touch-manipulation ${
                 showFilters || activeFilterCount > 0
                   ? "border-stone-900 bg-stone-900 text-white"
                   : "border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
@@ -626,8 +633,14 @@ export function FexiExplorer({
               {swiggyMode === "snapshot" && swiggyCoverage.length > 0 && (
                 <button
                   type="button"
-                  onClick={() => setShowCoverage((v) => !v)}
-                  className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-semibold ${
+                  onClick={() => {
+                    setShowCoverage((v) => {
+                      const next = !v;
+                      if (next) setSheetHeight((h) => (h === "collapsed" ? "half" : h));
+                      return next;
+                    });
+                  }}
+                  className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-semibold touch-manipulation ${
                     showCoverage
                       ? "bg-[#E85D04] text-white"
                       : "bg-orange-50 text-[#E85D04] hover:bg-orange-100"
@@ -834,10 +847,10 @@ export function FexiExplorer({
 
   const sheetHeightClass =
     sheetHeight === "expanded"
-      ? "h-[82vh]"
+      ? "h-[86dvh]"
       : sheetHeight === "half"
-        ? "h-[48vh]"
-        : "h-[168px]";
+        ? "h-[50dvh]"
+        : "h-[214px]";
 
   return (
     <main className="relative flex h-dvh w-screen overflow-hidden bg-[#FAFAF8]">
@@ -865,11 +878,12 @@ export function FexiExplorer({
           onPickOrigin={handlePickOrigin}
           origin={origin}
           route={route}
+          mobileBottomOffsetPx={214}
         />
 
-        {/* Mobile category legend button omitted for clarity; compact bottom sheet */}
+        {/* Mobile bottom sheet */}
         <div
-          className={`fixed inset-x-0 bottom-0 z-30 flex flex-col rounded-t-3xl border-t border-stone-200 bg-white shadow-2xl transition-all duration-300 md:hidden ${sheetHeightClass}`}
+          className={`fixed inset-x-0 bottom-0 z-30 flex flex-col rounded-t-3xl border-t border-stone-200 bg-white pb-[env(safe-area-inset-bottom)] shadow-2xl transition-[height] duration-300 md:hidden ${sheetHeightClass}`}
           aria-label="Places list sheet"
         >
           <button
@@ -879,15 +893,26 @@ export function FexiExplorer({
                 h === "collapsed" ? "half" : h === "half" ? "expanded" : "collapsed",
               )
             }
-            className="flex w-full shrink-0 flex-col items-center py-2 text-stone-400 hover:text-stone-700"
+            className="flex w-full shrink-0 touch-manipulation flex-col items-center gap-0.5 py-2 text-stone-500 hover:text-stone-800"
             aria-label="Resize bottom sheet"
           >
             <span className="h-1 w-10 rounded-full bg-stone-300" />
-            <span className="mt-0.5 text-[10px] font-semibold">
+            <span className="inline-flex items-center gap-1 text-[10px] font-semibold">
               {sheetHeight === "expanded" ? (
-                <ChevronDown className="h-3.5 w-3.5" />
+                <>
+                  <ChevronDown className="h-3 w-3" />
+                  Collapse sheet
+                </>
+              ) : sheetHeight === "half" ? (
+                <>
+                  <ChevronUp className="h-3 w-3" />
+                  Expand full list
+                </>
               ) : (
-                <ChevronUp className="h-3.5 w-3.5" />
+                <>
+                  <ChevronUp className="h-3 w-3" />
+                  Show {rankedResults.length} {rankedResults.length === 1 ? "spot" : "spots"}
+                </>
               )}
             </span>
           </button>
@@ -900,7 +925,7 @@ export function FexiExplorer({
         <div
           role="status"
           aria-live="polite"
-          className="fixed top-4 left-1/2 z-50 -translate-x-1/2 rounded-full bg-stone-900 px-4 py-2 text-xs font-semibold text-white shadow-xl"
+          className="fixed top-14 left-1/2 z-50 max-w-[calc(100%-2rem)] -translate-x-1/2 rounded-full bg-stone-900 px-4 py-2 text-center text-xs font-semibold text-white shadow-xl md:top-4"
         >
           {toast}
         </div>

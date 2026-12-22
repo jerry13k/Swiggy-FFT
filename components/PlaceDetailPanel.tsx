@@ -64,6 +64,27 @@ const SENTIMENT_LABEL = {
   neg: "Critical",
 } as const;
 
+function formatSnapshotTimestamp(iso: string): string {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso.slice(0, 10);
+  try {
+    const datePart = new Intl.DateTimeFormat("en-IN", {
+      timeZone: "Asia/Kolkata",
+      day: "numeric",
+      month: "short",
+    }).format(d);
+    const timePart = new Intl.DateTimeFormat("en-IN", {
+      timeZone: "Asia/Kolkata",
+      hour: "numeric",
+      minute: "2-digit",
+      hour12: true,
+    }).format(d);
+    return `${datePart}, ${timePart} IST`;
+  } catch {
+    return iso.slice(0, 10);
+  }
+}
+
 export function PlaceDetailPanel({
   place,
   swiggyMode,
@@ -183,7 +204,7 @@ export function PlaceDetailPanel({
       </div>
 
       {/* Scrollable body */}
-      <div className="flex-1 overflow-y-auto px-4 py-4 space-y-5 fexi-scroll">
+      <div className="flex-1 overflow-y-auto px-4 pt-4 pb-[calc(1.25rem+env(safe-area-inset-bottom))] space-y-5 fexi-scroll">
         {/* Primary action buttons */}
         <div className="flex flex-wrap gap-2">
           {hasCoords ? (
@@ -303,7 +324,7 @@ export function PlaceDetailPanel({
                 </div>
                 {place.swiggy?.checkedAt && (
                   <span className="text-stone-500">
-                    as of {place.swiggy.checkedAt.slice(0, 10)}
+                    Snapshot: {formatSnapshotTimestamp(place.swiggy.checkedAt)}
                   </span>
                 )}
               </div>
@@ -385,7 +406,7 @@ export function PlaceDetailPanel({
                 </div>
               )}
 
-              {/* Actions: ONLY when matching ID exists; link ONLY to API-returned URL */}
+              {/* Actions: ONLY when matching ID exists; prefer API-returned URL, otherwise honest Swiggy search link */}
               {place.swiggy?.foodId || place.swiggy?.dineoutId ? (
                 <div className="flex flex-wrap gap-2">
                   {place.swiggy.food && place.swiggy.foodId && (
@@ -394,17 +415,26 @@ export function PlaceDetailPanel({
                         href={place.swiggy.foodUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#E85D04] px-3 py-2 text-xs font-bold text-white hover:bg-[#d15203]"
+                        className="inline-flex flex-1 min-w-[140px] min-h-[40px] touch-manipulation items-center justify-center gap-1.5 rounded-xl bg-[#E85D04] px-3 py-2 text-xs font-bold text-white hover:bg-[#d15203]"
                       >
-                        <UtensilsCrossed className="h-3.5 w-3.5" />
+                        <UtensilsCrossed className="h-3.5 w-3.5 shrink-0" />
                         Order on Swiggy
-                        <ExternalLink className="h-3 w-3" />
+                        <ExternalLink className="h-3 w-3 shrink-0" />
                       </a>
                     ) : (
-                      <div className="flex-1 rounded-xl border border-orange-200 bg-orange-50 px-3 py-2 text-[11px] font-medium text-orange-950">
-                        <UtensilsCrossed className="mr-1 inline h-3 w-3" />
-                        Search &ldquo;{place.swiggy.swiggyName || place.name}&rdquo; on Swiggy Food
-                      </div>
+                      <a
+                        href={`https://www.swiggy.com/search?query=${encodeURIComponent(
+                          `${place.swiggy.swiggyName || place.name} Jamshedpur`,
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex flex-1 min-w-[140px] min-h-[40px] touch-manipulation items-center justify-center gap-1.5 rounded-xl bg-[#E85D04] px-3 py-2 text-xs font-bold text-white hover:bg-[#d15203]"
+                        title={`Search "${place.swiggy.swiggyName || place.name}" on Swiggy Food`}
+                      >
+                        <UtensilsCrossed className="h-3.5 w-3.5 shrink-0" />
+                        Search on Swiggy
+                        <ExternalLink className="h-3 w-3 shrink-0" />
+                      </a>
                     )
                   )}
                   {place.swiggy.dineout && place.swiggy.dineoutId && (
@@ -413,17 +443,26 @@ export function PlaceDetailPanel({
                         href={place.swiggy.dineoutUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-[#E85D04] bg-white px-3 py-2 text-xs font-bold text-[#E85D04] hover:bg-orange-50"
+                        className="inline-flex flex-1 min-w-[140px] min-h-[40px] touch-manipulation items-center justify-center gap-1.5 rounded-xl border border-[#E85D04] bg-white px-3 py-2 text-xs font-bold text-[#E85D04] hover:bg-orange-50"
                       >
-                        <CalendarCheck className="h-3.5 w-3.5" />
+                        <CalendarCheck className="h-3.5 w-3.5 shrink-0" />
                         Book a table
-                        <ExternalLink className="h-3 w-3" />
+                        <ExternalLink className="h-3 w-3 shrink-0" />
                       </a>
                     ) : (
-                      <div className="flex-1 rounded-xl border border-purple-200 bg-purple-50 px-3 py-2 text-[11px] font-medium text-purple-950">
-                        <CalendarCheck className="mr-1 inline h-3 w-3" />
-                        Search &ldquo;{place.swiggy.swiggyName || place.name}&rdquo; on Swiggy Dineout
-                      </div>
+                      <a
+                        href={`https://www.swiggy.com/search?query=${encodeURIComponent(
+                          `${place.swiggy.swiggyName || place.name} Jamshedpur`,
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex flex-1 min-w-[140px] min-h-[40px] touch-manipulation items-center justify-center gap-1.5 rounded-xl border border-[#E85D04] bg-white px-3 py-2 text-xs font-bold text-[#E85D04] hover:bg-orange-50"
+                        title={`Search "${place.swiggy.swiggyName || place.name}" on Swiggy Dineout`}
+                      >
+                        <CalendarCheck className="h-3.5 w-3.5 shrink-0" />
+                        Find on Dineout
+                        <ExternalLink className="h-3 w-3 shrink-0" />
+                      </a>
                     )
                   )}
                 </div>

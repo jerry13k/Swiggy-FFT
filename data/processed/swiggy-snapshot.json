@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T18:46:27.077Z",
+  "generatedAt": "2026-12-22T08:00:10.903Z",
   "source": "snapshot",
   "coverage": [
     {
       "city": "Jamshedpur",
       "placesChecked": 45,
-      "matchedFood": 19,
-      "matchedDineout": 18,
-      "matchedEither": 25,
+      "matchedFood": 24,
+      "matchedDineout": 20,
+      "matchedEither": 30,
       "notOnSwiggy": 12,
-      "ambiguous": 8
+      "ambiguous": 3
     }
   ],
   "places": {
@@ -17,7 +17,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "891647",
         "swiggyName": "Guild 45",
@@ -32,9 +32,28 @@
           "Indian"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.846,
-        "matchReason": "name=1.00, area=1.00, dist=2.50km",
+        "availability": "OPEN",
+        "matchScore": 0.876,
+        "matchReason": "name=1.00, area=1.00, dist=0.80km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Pizza",
+            "swiggyItemName": "Nashville Tabasco Chicken Neapolitan Pizza",
+            "menuItemId": "179518254",
+            "price": 845,
+            "isVeg": false,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          },
+          {
+            "chatDishName": "Butter Chicken Pizza",
+            "swiggyItemName": "Banjara Chicken Tikka",
+            "menuItemId": "213680775",
+            "price": 525,
+            "isVeg": false,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ],
         "dineoutId": "891647",
         "locality": "Bistupur",
         "offers": [
@@ -45,13 +64,17 @@
         ],
         "dealTitles": []
       },
-      "swiggyRating": 4.3
+      "swiggyRating": 4.3,
+      "dishPrices": {
+        "pizza": 845,
+        "butter chicken pizza": 525
+      }
     },
     "browntown": {
       "match": {
         "food": false,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "dineoutId": "1049166",
         "swiggyName": "Brown Town Roastery Cafe Restro",
@@ -63,8 +86,8 @@
         "locality": "Bistupur",
         "offers": [],
         "dealTitles": [],
-        "matchScore": 0.727,
-        "matchReason": "name=0.81, area=1.00, dist=2.90km"
+        "matchScore": 0.781,
+        "matchReason": "name=0.81, area=1.00, dist=0.50km"
       },
       "swiggyRating": 4.5
     },
@@ -72,7 +95,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "980608",
         "swiggyName": "Mint kitchen",
@@ -86,9 +109,9 @@
           "Continental"
         ],
         "areaName": "Sakchi",
-        "availability": "CLOSED - FOR NOW",
+        "availability": "OPEN",
         "matchScore": 1,
-        "matchReason": "name=1.00, area=1.00, dist=0.30km",
+        "matchReason": "name=1.00, area=1.00, dist=0.50km",
         "dineoutId": "980608",
         "locality": "Sakchi",
         "offers": [],
@@ -100,7 +123,7 @@
       "match": {
         "food": false,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "dineoutId": "864741",
         "swiggyName": "Mocha Cafe & Bar",
@@ -117,8 +140,8 @@
           }
         ],
         "dealTitles": [],
-        "matchScore": 0.739,
-        "matchReason": "name=1.00, area=0.33, dist=2.70km"
+        "matchScore": 0.793,
+        "matchReason": "name=1.00, area=0.33, dist=0.50km"
       },
       "swiggyRating": 4.6
     },
@@ -126,7 +149,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "430451",
         "swiggyName": "Chai Break",
@@ -142,9 +165,20 @@
           "Cafe"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.896,
-        "matchReason": "name=1.00, area=1.00, dist=2.40km, cuisine=0.50",
+        "availability": "OPEN",
+        "matchScore": 0.943,
+        "matchReason": "name=1.00, area=1.00, cuisine=0.50",
+        "matchedDishes": [
+          {
+            "chatDishName": "Arrabiata Pasta",
+            "swiggyItemName": "Arrabiata Pasta",
+            "menuItemId": "78049698",
+            "price": 370,
+            "isVeg": true,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ],
         "dineoutId": "897905",
         "locality": "Bistupur",
         "offers": [
@@ -155,21 +189,79 @@
         ],
         "dealTitles": []
       },
-      "swiggyRating": 4.2
+      "swiggyRating": 4.2,
+      "dishPrices": {
+        "arrabiata pasta": 370
+      }
     },
     "moon": {
       "match": {
-        "food": false,
-        "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
-        "source": "snapshot"
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "foodId": "937830",
+        "swiggyName": "Moon Brewery And Restaurant",
+        "rating": 4.3,
+        "totalRatings": "129",
+        "costForTwo": "₹350 for two",
+        "cuisines": [
+          "Italian",
+          "Indian",
+          "Chinese",
+          "Pizzas",
+          "Biryani",
+          "Continental",
+          "North Indian",
+          "Kebabs",
+          "Beverages",
+          "Burger"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.751,
+        "matchReason": "name=0.76, area=1.00, dist=0.20km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Cream Cheese Dumplings",
+            "swiggyItemName": "Chili Cream Cheese Dumplings (6pcs)",
+            "menuItemId": "147863005",
+            "price": 955,
+            "isVeg": true,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          },
+          {
+            "chatDishName": "Mexican Rice Bowl",
+            "swiggyItemName": "Mexican Burito Bowl",
+            "menuItemId": "147862851",
+            "price": 575,
+            "isVeg": true,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ],
+        "dineoutId": "878041",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "Flat 20% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.3,
+      "dishPrices": {
+        "cream cheese dumplings": 955,
+        "mexican rice bowl": 575
       }
     },
     "shreshtham": {
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot"
       }
     },
@@ -177,7 +269,7 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -186,7 +278,7 @@
       "match": {
         "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "716822",
         "swiggyName": "Aami Bangali",
@@ -199,17 +291,31 @@
           "Sweets"
         ],
         "areaName": "Sonari",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.78,
-        "matchReason": "name=1.00, area=1.00, dist=5.00km"
+        "availability": "OPEN",
+        "matchScore": 0.876,
+        "matchReason": "name=1.00, area=1.00, dist=1.10km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Fish Kabiraji",
+            "swiggyItemName": "Fish Kabiraji Bhetki (1Pcs)",
+            "menuItemId": "201684350",
+            "price": 330,
+            "isVeg": false,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ]
       },
-      "swiggyRating": 4.4
+      "swiggyRating": 4.4,
+      "dishPrices": {
+        "fish kabiraji": 330
+      }
     },
     "aaoka": {
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "1330605",
         "swiggyName": "Aaoka",
@@ -222,9 +328,20 @@
           "Indian"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.846,
-        "matchReason": "name=1.00, area=1.00, dist=3.00km",
+        "availability": "OPEN",
+        "matchScore": 0.876,
+        "matchReason": "name=1.00, area=1.00, dist=0.80km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Loaded Nachos",
+            "swiggyItemName": "Loaded Nachos",
+            "menuItemId": "209261779",
+            "price": 379,
+            "isVeg": true,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ],
         "dineoutId": "1330605",
         "locality": "Bistupur",
         "offers": [
@@ -235,13 +352,16 @@
         ],
         "dealTitles": []
       },
-      "swiggyRating": 4.2
+      "swiggyRating": 4.2,
+      "dishPrices": {
+        "loaded nachos": 379
+      }
     },
     "arabian-shawarma": {
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -250,7 +370,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "263185",
         "swiggyName": "The Chocolate Room",
@@ -270,8 +390,8 @@
         ],
         "areaName": "Bistupur",
         "availability": "OPEN",
-        "matchScore": 0.94,
-        "matchReason": "name=1.00, area=1.00, dist=3.00km",
+        "matchScore": 0.973,
+        "matchReason": "name=1.00, area=1.00, dist=0.90km",
         "dineoutId": "263185",
         "locality": "Bistupur",
         "offers": [
@@ -288,7 +408,7 @@
       "match": {
         "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "708077",
         "swiggyName": "Little Italy",
@@ -303,33 +423,66 @@
         ],
         "areaName": "Bistupur",
         "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.846,
-        "matchReason": "name=1.00, area=1.00, dist=3.00km"
+        "matchScore": 0.876,
+        "matchReason": "name=1.00, area=1.00, dist=1.00km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Pizza",
+            "swiggyItemName": "Barbeque Pizza",
+            "menuItemId": "176627683",
+            "price": 685,
+            "isVeg": true,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ]
       },
-      "swiggyRating": 4.2
+      "swiggyRating": 4.2,
+      "dishPrices": {
+        "pizza": 685
+      }
     },
     "mashq": {
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
     },
     "moti-mahal": {
       "match": {
-        "food": false,
+        "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
-        "dineoutId": "581814",
+        "foodId": "581814",
         "swiggyName": "Moti Mahal",
-        "rating": 3.9,
-        "totalRatings": "0",
-        "costForTwo": "",
-        "cuisines": [],
+        "rating": 4.4,
+        "totalRatings": "5.5K+",
+        "costForTwo": "₹999 for two",
+        "cuisines": [
+          "Kebabs",
+          "Chinese",
+          "Biryani"
+        ],
         "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.926,
+        "matchReason": "name=1.00, area=1.00, dist=1.10km, cuisine=0.50",
+        "matchedDishes": [
+          {
+            "chatDishName": "Chicken Tikka Biryani",
+            "swiggyItemName": "Chicken Tikka Biryani (6 Pieces)",
+            "menuItemId": "193168715",
+            "price": 475,
+            "isVeg": false,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ],
+        "dineoutId": "581814",
         "locality": "Bistupur",
         "offers": [
           {
@@ -337,17 +490,18 @@
             "description": ""
           }
         ],
-        "dealTitles": [],
-        "matchScore": 0.78,
-        "matchReason": "name=1.00, area=1.00, dist=3.60km"
+        "dealTitles": []
       },
-      "swiggyRating": 3.9
+      "swiggyRating": 4.4,
+      "dishPrices": {
+        "chicken tikka biryani": 475
+      }
     },
     "pumpkin": {
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot"
       }
     },
@@ -355,7 +509,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "627554",
         "swiggyName": "All That Bakes",
@@ -370,9 +524,20 @@
           "Pizzas"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.896,
-        "matchReason": "name=1.00, area=1.00, dist=3.00km, cuisine=0.50",
+        "availability": "OPEN",
+        "matchScore": 0.926,
+        "matchReason": "name=1.00, area=1.00, dist=1.00km, cuisine=0.50",
+        "matchedDishes": [
+          {
+            "chatDishName": "Tiramisu",
+            "swiggyItemName": "Tiramisu",
+            "menuItemId": "103237645",
+            "price": 359,
+            "isVeg": false,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ],
         "dineoutId": "860431",
         "locality": "Bistupur",
         "offers": [
@@ -383,13 +548,16 @@
         ],
         "dealTitles": []
       },
-      "swiggyRating": 4.6
+      "swiggyRating": 4.6,
+      "dishPrices": {
+        "tiramisu": 359
+      }
     },
     "anand": {
       "match": {
         "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "154840",
         "swiggyName": "Anand",
@@ -401,9 +569,9 @@
           "Chinese"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.94,
-        "matchReason": "name=1.00, area=1.00, dist=3.00km"
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00"
       },
       "swiggyRating": 4.5
     },
@@ -411,7 +579,7 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -420,7 +588,7 @@
       "match": {
         "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "412598",
         "swiggyName": "Banjara",
@@ -436,9 +604,9 @@
           "Oriental"
         ],
         "areaName": "Sonari",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.867,
-        "matchReason": "name=1.00, area=1.00, dist=4.70km"
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00"
       },
       "swiggyRating": 4.4
     },
@@ -446,7 +614,7 @@
       "match": {
         "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "546139",
         "swiggyName": "Bikkgane Biryani",
@@ -465,41 +633,24 @@
         "areaName": "Sakchi",
         "availability": "OPEN",
         "matchScore": 1,
-        "matchReason": "name=1.00, area=1.00, dist=0.30km"
+        "matchReason": "name=1.00, area=1.00, dist=0.50km"
       },
       "swiggyRating": 4.4
     },
     "biryani-by-kilo": {
       "match": {
         "food": false,
-        "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "dineout": false,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
-        "dineoutId": "878677",
-        "swiggyName": "Biryani By Kilo",
-        "rating": 4,
-        "totalRatings": "0",
-        "costForTwo": "",
-        "cuisines": [],
-        "areaName": "Sakchi",
-        "locality": "Sakchi",
-        "offers": [
-          {
-            "title": "Flat 45% off + 10% cashback",
-            "description": ""
-          }
-        ],
-        "dealTitles": [],
-        "matchScore": 0.973,
-        "matchReason": "name=1.00, area=1.00, dist=0.70km"
-      },
-      "swiggyRating": 4
+        "notOnSwiggy": true
+      }
     },
     "blue-diamond": {
       "match": {
         "food": false,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "dineoutId": "1049296",
         "swiggyName": "The Blue Diamond",
@@ -511,8 +662,8 @@
         "locality": "Bistupur",
         "offers": [],
         "dealTitles": [],
-        "matchScore": 0.867,
-        "matchReason": "name=1.00, area=1.00, dist=3.60km"
+        "matchScore": 0.973,
+        "matchReason": "name=1.00, area=1.00, dist=1.50km"
       },
       "swiggyRating": 4
     },
@@ -520,7 +671,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "830353",
         "swiggyName": "Bottles",
@@ -535,9 +686,9 @@
           "North Indian"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.94,
-        "matchReason": "name=1.00, area=1.00, dist=2.90km",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00, dist=0.50km",
         "dineoutId": "828195",
         "locality": "Bistupur",
         "offers": [
@@ -552,18 +703,46 @@
     },
     "brothers-chaap": {
       "match": {
-        "food": false,
+        "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
-        "notOnSwiggy": true
+        "foodId": "639292",
+        "swiggyName": "Brother'S Chaap (Ad)",
+        "rating": 4.3,
+        "totalRatings": "2.3K+",
+        "costForTwo": "₹299 for two",
+        "cuisines": [
+          "Tandoor",
+          "Chinese",
+          "Biryani"
+        ],
+        "areaName": "Sakchi",
+        "availability": "OPEN",
+        "matchScore": 0.82,
+        "matchReason": "name=0.91, area=1.00, dist=1.00km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Chaap",
+            "swiggyItemName": "Roasted Chaap",
+            "menuItemId": "114900611",
+            "price": 149,
+            "isVeg": true,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ]
+      },
+      "swiggyRating": 4.3,
+      "dishPrices": {
+        "chaap": 149
       }
     },
     "cava-by-ganga-regency": {
       "match": {
         "food": false,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "dineoutId": "864730",
         "swiggyName": "Cava - By Ganga Regency",
@@ -581,7 +760,7 @@
         ],
         "dealTitles": [],
         "matchScore": 0.876,
-        "matchReason": "name=1.00, area=1.00, dist=1.10km"
+        "matchReason": "name=1.00, area=1.00, dist=0.80km"
       },
       "swiggyRating": 4.2
     },
@@ -589,7 +768,7 @@
       "match": {
         "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "163436",
         "swiggyName": "New Chappan Bhog - Bistupur",
@@ -601,25 +780,43 @@
           "Snacks"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.802,
-        "matchReason": "name=0.80, area=1.00, dist=3.00km"
+        "availability": "OPEN",
+        "matchScore": 0.836,
+        "matchReason": "name=0.80, area=1.00, dist=1.30km"
       },
       "swiggyRating": 4.7
     },
     "dasprakash": {
       "match": {
         "food": false,
-        "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
-        "source": "snapshot"
-      }
+        "dineout": true,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "dineoutId": "1249650",
+        "swiggyName": "Dasaprakash",
+        "rating": 4.3,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Bistupur",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "Flat 35% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.819,
+        "matchReason": "name=0.91, area=0.33, dist=0.10km"
+      },
+      "swiggyRating": 4.3
     },
     "ganga-regency": {
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "127034",
         "swiggyName": "Hotel Ganga Regency",
@@ -635,7 +832,7 @@
         "areaName": "Sakchi",
         "availability": "OPEN",
         "matchScore": 0.973,
-        "matchReason": "name=1.00, area=1.00, dist=1.10km",
+        "matchReason": "name=1.00, area=1.00, dist=0.90km",
         "dineoutId": "127034",
         "locality": "Sakchi",
         "offers": [
@@ -652,7 +849,7 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot"
       }
     },
@@ -660,7 +857,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "1303996",
         "swiggyName": "Kadhi Patta",
@@ -677,9 +874,9 @@
           "North Indian"
         ],
         "areaName": "Sakchi",
-        "availability": "CLOSED - FOR NOW",
+        "availability": "OPEN",
         "matchScore": 0.973,
-        "matchReason": "name=1.00, area=1.00, dist=0.80km",
+        "matchReason": "name=1.00, area=1.00, dist=0.70km",
         "dineoutId": "1303996",
         "locality": "Sakchi",
         "offers": [
@@ -696,7 +893,7 @@
       "match": {
         "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "476303",
         "swiggyName": "Lion's Pride",
@@ -711,17 +908,41 @@
           "Indian"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.846,
-        "matchReason": "name=1.00, area=1.00, dist=2.90km"
+        "availability": "OPEN",
+        "matchScore": 0.876,
+        "matchReason": "name=1.00, area=1.00, dist=1.00km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Butter Garlic Prawns",
+            "swiggyItemName": "Prawns Butter Garlic",
+            "menuItemId": "108217666",
+            "price": 470.4,
+            "isVeg": false,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          },
+          {
+            "chatDishName": "Honey Lemon Chicken",
+            "swiggyItemName": "Lemon Honey Chicken",
+            "menuItemId": "84095955",
+            "price": 361.2,
+            "isVeg": false,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ]
       },
-      "swiggyRating": 4.3
+      "swiggyRating": 4.3,
+      "dishPrices": {
+        "butter garlic prawns": 470.4,
+        "honey lemon chicken": 361.2
+      }
     },
     "mahakal-chai": {
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -730,7 +951,7 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -739,24 +960,38 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
     },
     "panjab-warga": {
       "match": {
-        "food": false,
+        "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
-        "source": "snapshot"
-      }
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "foodId": "711316",
+        "swiggyName": "Panjab Warga Restro Bar",
+        "rating": 4.2,
+        "totalRatings": "481",
+        "costForTwo": "₹300 for two",
+        "cuisines": [
+          "Punjabi",
+          "Tandoor"
+        ],
+        "areaName": "Bistupur",
+        "availability": "CLOSED - TEMPORARILY",
+        "matchScore": 0.762,
+        "matchReason": "name=1.00, area=0.00, dist=2.40km"
+      },
+      "swiggyRating": 4.2
     },
     "pind-balluchi": {
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "973266",
         "swiggyName": "Pind Balluchi",
@@ -767,9 +1002,9 @@
           "North Indian"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.867,
-        "matchReason": "name=1.00, area=1.00, dist=5.00km",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00",
         "dineoutId": "893116",
         "locality": "Bistupur",
         "offers": [
@@ -786,7 +1021,7 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -795,7 +1030,7 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -804,7 +1039,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "1003295",
         "swiggyName": "Starbucks Coffee",
@@ -820,9 +1055,9 @@
           "Ice Cream"
         ],
         "areaName": "Jamshedpur  inner Circle",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.867,
-        "matchReason": "name=1.00, area=1.00, dist=3.30km",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00, dist=0.40km",
         "dineoutId": "1200674",
         "locality": "Kadma",
         "offers": [
@@ -839,7 +1074,7 @@
       "match": {
         "food": true,
         "dineout": true,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "foodId": "864268",
         "swiggyName": "Shree Sukh Sagar",
@@ -852,9 +1087,9 @@
           "Indian"
         ],
         "areaName": "Bistupur",
-        "availability": "CLOSED - FOR NOW",
-        "matchScore": 0.749,
-        "matchReason": "name=0.84, area=1.00, dist=2.80km",
+        "availability": "OPEN",
+        "matchScore": 0.776,
+        "matchReason": "name=0.84, area=1.00",
         "dineoutId": "1049266",
         "locality": "Bistupur",
         "offers": [],
@@ -864,25 +1099,60 @@
     },
     "tonik": {
       "match": {
-        "food": false,
+        "food": true,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
-        "source": "snapshot"
-      }
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "foodId": "1032325",
+        "swiggyName": "Tonik Brewery And Kitchen",
+        "rating": 4.6,
+        "totalRatings": "12",
+        "costForTwo": "₹999 for two",
+        "cuisines": [
+          "Chinese",
+          "Biryani",
+          "Continental",
+          "Indian",
+          "Tandoor"
+        ],
+        "areaName": "Sonari",
+        "availability": "OPEN",
+        "matchScore": 0.728,
+        "matchReason": "name=0.78, area=1.00"
+      },
+      "swiggyRating": 4.6
     },
     "udipi": {
       "match": {
         "food": false,
-        "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
-        "source": "snapshot"
-      }
+        "dineout": true,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "dineoutId": "904656",
+        "swiggyName": "Udipi'S Upahar",
+        "rating": 4,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Sonari",
+        "locality": "Sonari",
+        "offers": [
+          {
+            "title": "Flat 20% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.845,
+        "matchReason": "name=0.78, area=1.00, dist=0.00km"
+      },
+      "swiggyRating": 4
     },
     "umami": {
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
@@ -891,7 +1161,7 @@
       "match": {
         "food": false,
         "dineout": false,
-        "checkedAt": "2026-12-21T18:46:27.077Z",
+        "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
       }
