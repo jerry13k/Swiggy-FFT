@@ -106,7 +106,14 @@ export async function aggregatePlace(params: {
   const uniqueRawDishes = Array.from(new Set(rawOccurrences.map((o) => o.raw)));
   const rawToCanonical = new Map<string, { name: string; veg: VegTag }>();
 
-  if (uniqueRawDishes.length > 0) {
+  // Use fast deterministic dish normalization when only a few raw variants exist,
+  // avoiding unnecessary rate-limit bursts across hundreds of multi-city places.
+  if (
+    process.env.OFFLINE_CACHE_ONLY !== "1" &&
+    uniqueRawDishes.length > 1 &&
+    uniqueRawDishes.length <= 20 &&
+    mentions.length >= 2
+  ) {
     const cacheKey = JSON.stringify({
       version: "v1-dish-norm",
       provider: llm.name,
@@ -193,14 +200,28 @@ export async function aggregatePlace(params: {
     (a, b) => b.mentions - a.mentions || b.sentiment.pos - a.sentiment.pos || a.name.localeCompare(b.name),
   );
 
+  const LUKEWARM_RE = /\b(okayish|okish|mid|meh|average|mediocre|overrated|overpriced|underwhelming)\b/i;
+  const EXCLUSION_RE = /\b(except|other than|apart from|don'?t recommend|skip|avoid)\b/i;
+
   const reviews: Review[] = mentions
-    .map((m, idx) => ({
-      memberAlias: formatMemberDisplay(m.alias, aliasToSender, anonymizeMembers),
-      text: sanitizeReviewQuote(m.text, 200),
-      date: m.date,
-      sentiment: m.sentiment,
-      dishes: mentionDishes.has(idx) ? Array.from(mentionDishes.get(idx)!) : undefined,
-    }))
+    .filter((m) => {
+      if (m.sentiment === "neg") return false;
+      const t = m.text.trim();
+      if (!t) return false;
+      if (t.includes("?")) return false;
+      if (LUKEWARM_RE.test(t) || EXCLUSION_RE.test(t)) return false;
+      return true;
+    })
+    .map((m) => {
+      const idx = mentions.indexOf(m);
+      return {
+        memberAlias: formatMemberDisplay(m.alias, aliasToSender, anonymizeMembers),
+        text: sanitizeReviewQuote(m.text, 200),
+        date: m.date,
+        sentiment: m.sentiment,
+        dishes: mentionDishes.has(idx) ? Array.from(mentionDishes.get(idx)!) : undefined,
+      };
+    })
     .sort((a, b) => b.date.localeCompare(a.date));
 
   return {

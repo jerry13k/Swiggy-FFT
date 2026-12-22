@@ -6,6 +6,7 @@ import path from "path";
 loadEnvConfig(process.cwd());
 
 import { loadAllChatPlaces, loadPlaces } from "../lib/data";
+import { getCityConfig } from "../lib/cities";
 import { DEFAULT_CITY_CENTER_LAT, DEFAULT_CITY_CENTER_LNG } from "../lib/env";
 import {
   evaluateCandidates,
@@ -39,8 +40,8 @@ function refuseInProduction() {
   }
 }
 
-function getCityLabel(_place: Place): string {
-  return "Jamshedpur";
+function getCityLabel(place: Place): string {
+  return place.city || "Jamshedpur";
 }
 
 function collectDiscoveryQueries(places: Place[]): string[] {
@@ -257,8 +258,9 @@ async function main() {
 
     for (const place of places) {
       const hasOwnCoords = Number.isFinite(place.lat) && Number.isFinite(place.lng);
-      const lat = hasOwnCoords ? place.lat : centerLat;
-      const lng = hasOwnCoords ? place.lng : centerLng;
+      const cityCfg = getCityConfig(place.city);
+      const lat = hasOwnCoords ? place.lat : (cityCfg?.centerLat ?? centerLat);
+      const lng = hasOwnCoords ? place.lng : (cityCfg?.centerLng ?? centerLng);
       const entry = matchesByPlace.get(place.id)!;
 
       try {
@@ -418,8 +420,9 @@ async function main() {
     await dineSession.connect();
     for (const place of places) {
       const hasOwnCoords = Number.isFinite(place.lat) && Number.isFinite(place.lng);
-      const lat = hasOwnCoords ? place.lat : centerLat;
-      const lng = hasOwnCoords ? place.lng : centerLng;
+      const cityCfg = getCityConfig(place.city);
+      const lat = hasOwnCoords ? place.lat : (cityCfg?.centerLat ?? centerLat);
+      const lng = hasOwnCoords ? place.lng : (cityCfg?.centerLng ?? centerLng);
       const entry = matchesByPlace.get(place.id)!;
 
       try {

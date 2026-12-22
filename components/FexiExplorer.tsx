@@ -59,6 +59,7 @@ export function FexiExplorer({
   isDev,
 }: FexiExplorerProps) {
   const [query, setQuery] = useState("");
+  const [city, setCity] = useState("all");
   const [category, setCategory] = useState<PlaceCategory | "all">("all");
   const [area, setArea] = useState("all");
   const [vegOnly, setVegOnly] = useState(false);
@@ -93,12 +94,14 @@ export function FexiExplorer({
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const qParam = params.get("q");
+    const cityParam = params.get("city");
     const placeParam = params.get("place");
     const catParam = params.get("category") as PlaceCategory | null;
     const vegParam = params.get("veg");
     const favParam = params.get("fav");
 
     if (qParam) setQuery(qParam);
+    if (cityParam) setCity(cityParam);
     if (catParam && CATEGORY_LIST.some((c) => c.id === catParam)) setCategory(catParam);
     if (vegParam === "1") setVegOnly(true);
     if (favParam === "1") setGroupFavourite(true);
@@ -112,6 +115,7 @@ export function FexiExplorer({
   useEffect(() => {
     const params = new URLSearchParams();
     if (selectedPlaceId) params.set("place", selectedPlaceId);
+    if (city !== "all") params.set("city", city);
     if (query.trim()) params.set("q", query.trim());
     if (category !== "all") params.set("category", category);
     if (vegOnly) params.set("veg", "1");
@@ -119,7 +123,7 @@ export function FexiExplorer({
     const qs = params.toString();
     const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, "", newUrl);
-  }, [selectedPlaceId, query, category, vegOnly, groupFavourite]);
+  }, [selectedPlaceId, city, query, category, vegOnly, groupFavourite]);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
@@ -128,18 +132,29 @@ export function FexiExplorer({
     }, 2600);
   }, []);
 
+  const cities = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const p of initialPlaces) {
+      const c = p.city?.trim() || "Jamshedpur";
+      counts.set(c, (counts.get(c) ?? 0) + 1);
+    }
+    return Array.from(counts.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  }, [initialPlaces]);
+
   const areas = useMemo(() => {
     const set = new Set<string>();
     for (const p of initialPlaces) {
+      if (city !== "all" && (p.city?.trim() || "Jamshedpur") !== city) continue;
       if (p.area?.trim()) set.add(p.area.trim());
     }
     return Array.from(set).sort();
-  }, [initialPlaces]);
+  }, [initialPlaces, city]);
 
   const rankedResults = useMemo(
     () =>
       filterAndRankPlaces(initialPlaces, {
         query,
+        city,
         category,
         area,
         vegOnly,
@@ -154,6 +169,7 @@ export function FexiExplorer({
     [
       initialPlaces,
       query,
+      city,
       category,
       area,
       vegOnly,
@@ -176,6 +192,7 @@ export function FexiExplorer({
 
   const activeFilterCount = useMemo(() => {
     let n = 0;
+    if (city !== "all") n++;
     if (category !== "all") n++;
     if (area !== "all") n++;
     if (vegOnly) n++;
@@ -186,7 +203,7 @@ export function FexiExplorer({
     if (minMentions > 1) n++;
     if (searchThisArea) n++;
     return n;
-  }, [category, area, vegOnly, swiggyFood, swiggyDineout, notOnSwiggy, groupFavourite, minMentions, searchThisArea]);
+  }, [city, category, area, vegOnly, swiggyFood, swiggyDineout, notOnSwiggy, groupFavourite, minMentions, searchThisArea]);
 
   const topNotOnSwiggy = useMemo(
     () =>
@@ -337,6 +354,7 @@ export function FexiExplorer({
 
   const handleResetFilters = () => {
     setQuery("");
+    setCity("all");
     setCategory("all");
     setArea("all");
     setVegOnly(false);
@@ -397,7 +415,9 @@ export function FexiExplorer({
                   FEXI Map
                 </h1>
                 <p className="mt-0.5 text-[11px] font-medium text-stone-500">
-                  Jamshedpur · {initialPlaces.length} verified spots
+                  {cities.length > 1
+                    ? `${cities.length} cities · ${initialPlaces.length} verified spots`
+                    : `${cities[0]?.[0] ?? "Jamshedpur"} · ${initialPlaces.length} verified spots`}
                 </p>
               </div>
             </div>
@@ -439,6 +459,45 @@ export function FexiExplorer({
               </button>
             )}
           </div>
+
+          {/* City switcher (shown whenever dataset spans multiple cities) */}
+          {cities.length > 1 && (
+            <div className="mt-2.5 flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+              <button
+                type="button"
+                onClick={() => {
+                  setCity("all");
+                  setArea("all");
+                  setSelectedPlaceId(null);
+                }}
+                className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-semibold transition touch-manipulation ${
+                  city === "all"
+                    ? "border-[#E85D04] bg-[#E85D04] text-white"
+                    : "border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
+                }`}
+              >
+                All cities ({initialPlaces.length})
+              </button>
+              {cities.map(([name, count]) => (
+                <button
+                  key={name}
+                  type="button"
+                  onClick={() => {
+                    setCity(name);
+                    setArea("all");
+                    setSelectedPlaceId(null);
+                  }}
+                  className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-semibold transition touch-manipulation ${
+                    city === name
+                      ? "border-[#E85D04] bg-[#E85D04] text-white"
+                      : "border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
+                  }`}
+                >
+                  {name} ({count})
+                </button>
+              ))}
+            </div>
+          )}
 
           {/* Quick filter bar */}
           <div className="mt-2.5 flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
@@ -797,6 +856,7 @@ export function FexiExplorer({
                       </div>
                       <p className="mt-0.5 text-xs text-stone-500">
                         {cat.label}
+                        {place.city && (cities.length > 1 || city === "all") ? ` · ${place.city}` : ""}
                         {place.area ? ` · ${place.area}` : ""}
                         {!(Number.isFinite(place.lat) && Number.isFinite(place.lng)) && (
                           <span className="ml-1.5 inline-flex items-center rounded bg-amber-50 px-1.5 py-0.5 text-[10px] font-semibold text-amber-800 border border-amber-200">
@@ -869,6 +929,8 @@ export function FexiExplorer({
           centerLat={centerLat}
           centerLng={centerLng}
           places={mapPlaces}
+          allPlaces={initialPlaces}
+          cityFilter={city}
           selectedPlaceId={selectedPlaceId}
           hoveredPlaceId={hoveredPlaceId}
           onSelectPlace={handleSelectPlace}

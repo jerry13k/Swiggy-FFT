@@ -9,6 +9,7 @@ export interface MapBounds {
 
 export interface SearchFilters {
   query: string;
+  city?: string; // "all" or city name
   category: PlaceCategory | "all";
   area: string; // "all" or area name
   vegOnly: boolean;
@@ -32,6 +33,9 @@ export function filterAndRankPlaces(places: Place[], filters: SearchFilters): Ra
   const ranked: RankedPlace[] = [];
 
   for (const place of places) {
+    if (filters.city && filters.city !== "all" && (place.city ?? "Jamshedpur").toLowerCase() !== filters.city.toLowerCase()) {
+      continue;
+    }
     if (filters.category !== "all" && place.category !== filters.category) continue;
     if (filters.area !== "all" && (place.area ?? "").toLowerCase() !== filters.area.toLowerCase()) {
       continue;
@@ -77,12 +81,13 @@ export function filterAndRankPlaces(places: Place[], filters: SearchFilters): Ra
     )[0];
 
     const nameMatch = place.name.toLowerCase().includes(q);
+    const cityMatch = (place.city ?? "").toLowerCase().includes(q);
     const areaMatch = (place.area ?? "").toLowerCase().includes(q);
     const cuisineMatch = (place.cuisine ?? []).some((c) => c.toLowerCase().includes(q));
     const categoryMatch = place.category.replace("_", " ").includes(q);
     const reviewMatch = place.reviews.some((r) => r.text.toLowerCase().includes(q));
 
-    if (!bestDish && !nameMatch && !areaMatch && !cuisineMatch && !categoryMatch && !reviewMatch) {
+    if (!bestDish && !nameMatch && !cityMatch && !areaMatch && !cuisineMatch && !categoryMatch && !reviewMatch) {
       continue;
     }
 

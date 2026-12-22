@@ -22,6 +22,8 @@ interface MapViewProps {
   centerLat: number;
   centerLng: number;
   places: Place[];
+  allPlaces?: Place[];
+  cityFilter?: string;
   selectedPlaceId: string | null;
   hoveredPlaceId: string | null;
   onSelectPlace: (placeId: string) => void;
@@ -151,6 +153,8 @@ export function MapView({
   centerLat,
   centerLng,
   places,
+  allPlaces,
+  cityFilter = "all",
   selectedPlaceId,
   hoveredPlaceId,
   onSelectPlace,
@@ -164,10 +168,12 @@ export function MapView({
 }: MapViewProps) {
   const mapRef = useRef<MapRef | null>(null);
   const hasFittedInitial = useRef(false);
+  const lastFittedCity = useRef<string>(cityFilter);
   const lastPannedPlaceId = useRef<string | null>(null);
   const [mapLoaded, setMapLoaded] = useState(false);
   const [cursor, setCursor] = useState<string>("grab");
   const [isMobile, setIsMobile] = useState(false);
+  const [stackedChoice, setStackedChoice] = useState<Place[] | null>(null);
 
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 767px)");
@@ -180,6 +186,11 @@ export function MapView({
   const pinnedPlaces = useMemo(
     () => places.filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lng)),
     [places],
+  );
+
+  const allPinnedPlaces = useMemo(
+    () => (allPlaces ?? places).filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lng)),
+    [allPlaces, places],
   );
 
   const geojsonData = useMemo<GeoJSON.FeatureCollection<GeoJSON.Point>>(
@@ -323,10 +334,21 @@ export function MapView({
     fitAllPlaces();
   }, [mapLoaded, pinnedPlaces.length, selectedPlaceId, fitAllPlaces]);
 
-  // Reliably fly to the selected place past clusterMaxZoom (14) whenever selection changes
+  // Fit bounds when cityFilter changes so switching cities flies the map smoothly
+  useEffect(() => {
+    if (!mapLoaded || !hasFittedInitial.current) return;
+    if (lastFittedCity.current === cityFilter) return;
+    lastFittedCity.current = cityFilter;
+    setStackedChoice(null);
+    if (!selectedPlaceId && pinnedPlaces.length > 0) {
+      requestAnimationFrame(() => fitAllPlaces());
+    }
+  }, [mapLoaded, cityFilter, selectedPlaceId, pinnedPlaces.length, fitAllPlaces]);
+
+  // Always resolve selected pin from ALL pinned places (even if hidden by a filter / clicked from Coverage!)
   const selectedPlaceObj = useMemo(
-    () => (selectedPlaceId ? pinnedPlaces.find((p) => p.id === selectedPlaceId) ?? null : null),
-    [pinnedPlaces, selectedPlaceId],
+    () => (selectedPlaceId ? allPinnedPlaces.find((p) => p.id === selectedPlaceId) ?? null : null),
+    [allPinnedPlaces, selectedPlaceId],
   );
 
   useEffect(() => {
@@ -419,10 +441,23 @@ export function MapView({
 
       if (feature.layer.id === "fexi-unclustered-point") {
         const id = feature.properties?.id;
-        if (typeof id === "string") onSelectPlace(id);
+        if (typeof id !== "string") return;
+        const clicked = pinnedPlaces.find((p) => p.id === id);
+        if (clicked) {
+          // If 2+ places share nearly identical coordinates, offer a compact chooser popover
+          const coLocated = pinnedPlaces.filter(
+            (p) => Math.abs(p.lat - clicked.lat) < 0.00018 && Math.abs(p.lng - clicked.lng) < 0.00018,
+          );
+          if (coLocated.length > 1) {
+            setStackedChoice(coLocated);
+            return;
+          }
+        }
+        setStackedChoice(null);
+        onSelectPlace(id);
       }
     },
-    [pickingOrigin, onPickOrigin, onSelectPlace],
+    [pickingOrigin, onPickOrigin, onSelectPlace, pinnedPlaces],
   );
 
   const handleMouseMove = useCallback(
@@ -547,6 +582,46 @@ export function MapView({
       {pickingOrigin && (
         <div className="pointer-events-none absolute top-4 left-1/2 z-20 max-w-[calc(100%-6rem)] -translate-x-1/2 rounded-full bg-stone-900 px-4 py-2 text-center text-xs font-semibold text-white shadow-lg">
           Tap anywhere on the map to set your starting point
+        </div>
+      )}
+
+      {/* Chooser popover when clicking a pin shared by multiple venues */}
+      {stackedChoice && stackedChoice.length > 1 && (
+        <div
+          role="dialog"
+          aria-label="Multiple spots at this location"
+          className="absolute top-14 left-1/2 z-40 w-[min(92vw,300px)] -translate-x-1/2 rounded-2xl border border-stone-200 bg-white p-3 shadow-2xl md:top-4"
+        >
+          <div className="flex items-center justify-between gap-2 pb-2 border-b border-stone-100">
+            <p className="text-xs font-bold text-stone-900">
+              {stackedChoice.length} spots share this pin
+            </p>
+            <button
+              type="button"
+              onClick={() => setStackedChoice(null)}
+              className="rounded-md px-1.5 py-0.5 text-[11px] font-semibold text-stone-500 hover:bg-stone-100"
+            >
+              Close
+            </button>
+          </div>
+          <div className="mt-1.5 max-h-56 space-y-1 overflow-y-auto fexi-scroll">
+            {stackedChoice.map((p) => (
+              <button
+                key={p.id}
+                type="button"
+                onClick={() => {
+                  setStackedChoice(null);
+                  onSelectPlace(p.id);
+                }}
+                className="flex w-full items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-left text-xs hover:bg-orange-50"
+              >
+                <span className="truncate font-semibold text-stone-900">{p.name}</span>
+                <span className="shrink-0 text-[10px] text-stone-500 tabular-nums">
+                  {p.mentions}×
+                </span>
+              </button>
+            ))}
+          </div>
         </div>
       )}
     </div>

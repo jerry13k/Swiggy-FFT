@@ -8,7 +8,7 @@ import type { PlaceCategory, SentimentLabel } from "./types";
 const WINDOW_SIZE = 60;
 const WINDOW_OVERLAP = 5;
 const CONTEXT_MESSAGES = 3;
-const PROMPT_VERSION = "v2-jsr-strict";
+const PROMPT_VERSION = "v3-multi-city";
 
 export const mentionSchema = z.object({
   messageId: z.string(),
@@ -16,7 +16,7 @@ export const mentionSchema = z.object({
   canonicalName: z.string().min(1),
   areaHint: z.string().nullable().optional(),
   city: z.string().nullable().optional(),
-  isJamshedpur: z.boolean(),
+  isJamshedpur: z.boolean().optional().default(false),
   category: z.enum([
     "restaurant",
     "cafe",
@@ -90,16 +90,19 @@ const EXTRACTION_GEMINI_SCHEMA: Schema = {
   required: ["mentions"],
 };
 
-const EXTRACTION_SYSTEM_PROMPT = `You extract food place recommendations from an Indian college WhatsApp food group (XLRI Jamshedpur students).
+const EXTRACTION_SYSTEM_PROMPT = `You extract food place recommendations from an Indian college WhatsApp food group (multi-city).
 Messages mix English, Hinglish (e.g. "bekar jagah hai matt jao", "goated", "mast", "thoda mid"), emojis, typos, and nicknames.
 
 CRITICAL RULES:
 1. Only extract real named restaurants, cafes, pubs, bakeries, sweet shops, street food stalls, fast food outlets, or cloud kitchens. Do NOT extract generic foods, cities, malls alone, or jokes.
-2. This map is ONLY for **Jamshedpur (JSR), Jharkhand, India**. Students also frequently ask about Mumbai, Bangalore, Pune, Goa, Hyderabad, Kolkata, Delhi, Banaras, Jaipur, Indore, Raipur, Bhopal, Udaipur, Mysore, Manipal, Mangalore, Guntur, Cochin, Gwalior, Guwahati, Puri, Darjeeling, Mussoorie, Nagpur, Nashik, Alibaug, Shillong, Amritsar, Chennai, Bhubaneswar, Gangtok, NY, Bangkok, etc.
-   - Set isJamshedpur=false for ANY place belonging to another city thread!
-   - Set isJamshedpur=true when the message is answering a Jamshedpur/JSR/Bistupur/Sakchi/Sonari/Kadma/Telco/campus query, OR discussing well-known campus/Jamshedpur hangouts without another city specified (e.g. Browntown, Mocha, Guild / Guild 45, Moon, Aaoka, Pumpkin / Pumpkkin, Tan Coffee, Mint Kitchen / Mint, Novelty, Moti Mahal, Chai Break, Blue Diamond, Ganga Regency / Cava, Pind Balluchi PNM Mall, Panjab Warga, Aami Bangali / Ami Bangali, Shreshtham / Srestham, Shaligram Sweets, Chappan Bhog, Arabian Shawarma, Apna Shawarma, Shawarmajaan, Apna Canteen, Mashq, Harida, Bottles, Nom Nom Wok, Chocolate Room, Lion's Pride, Tonik, Universal, Khao Galli Bistupur, Mahakal Chai, Shiv Shambu, Waffle Affair, Anand, Dasprakash, Udipi, Sukh Sagar Sakchi, Brothers Chaap, Banjara, Kadhi Patta, Little Italy, All That Bakes, Starbucks, Biryani By Kilo, Bikkgane, Bon Appétit, Sora, Hasapi, Dosa vala thela).
-   - IMPORTANT: When someone asks about "Mocha Delhi" or "Mocha" inside an Ahmedabad/other-city thread, set isJamshedpur=false. When discussing "Mocha" standalone as a campus spot, set isJamshedpur=true.
-3. For each mention, resolve obvious typos/short names into canonicalName:
+2. DO NOT extract pure questions/requests (e.g. "any veg recos in chandigarh?") or exclusions (e.g. "(except novelty)"). Only extract when a member is naming, recommending, or commenting on a place.
+3. MULTI-CITY: Extract places for ALL Indian cities discussed in the chat!
+   - Determine the "city" accurately from the message AND the surrounding thread context (e.g., if a message asks "Any veg food recommendations for Chandigarh?" and replies list "Ovenfresh", "Pal dhaba sector 22", set city="Chandigarh" for each reply!).
+   - Use standard city names: "Jamshedpur", "Kolkata", "Delhi", "Gurgaon", "Noida", "Mumbai", "Bengaluru", "Pune", "Hyderabad", "Goa", "Chandigarh", "Jaipur", "Ahmedabad", "Chennai", "Ranchi", "Patna", "Bhubaneswar", "Lucknow", "Nagpur", "Indore", "Surat", "Kochi", "Varanasi", "Udaipur", "Amritsar", "Bhopal", "Raipur", "Guwahati", "Shillong", "Mysuru", "Mangaluru", "Manipal", "Dehradun", etc.
+   - If NO city is stated in the message or thread context and the place is a Jamshedpur/XLRI campus hangout (e.g. Browntown, Mocha, Guild 45, Moon, Aaoka, Pumpkin, Tan Coffee, Mint Kitchen, Novelty, Moti Mahal, Chai Break, Blue Diamond, Ganga Regency, Cava, Pind Balluchi PNM, Panjab Warga, Aami Bangali, Shreshtham, Shaligram Sweets, Chappan Bhog, Arabian Shawarma, Apna Shawarma, Mashq, Bottles, Nom Nom Wok, Chocolate Room, Lion's Pride, Tonik, Anand, Dasprakash, Udipi, Sukh Sagar, Brothers Chaap, Banjara, Kadhi Patta, Little Italy, All That Bakes), set city="Jamshedpur" and isJamshedpur=true.
+   - Set isJamshedpur=true ONLY when city is "Jamshedpur". If a city truly cannot be determined from context, set city=null.
+   - Skip foreign/international cities outside India (e.g., Bangkok, New York, Dubai, London).
+4. Resolve obvious typos/short names into clean Title Case canonicalName:
    - "Guild" / "guild 45" -> "Guild 45"
    - "Pumpkkin" / "Pumpkin jsr" -> "Pumpkin"
    - "Srestham" -> "Shreshtham"
@@ -107,10 +110,9 @@ CRITICAL RULES:
    - "Mint" -> "Mint Kitchen"
    - "Browntown" / "Brown Town" -> "Browntown"
    - "Tan" / "Tan Coffee jsr" -> "Tan Coffee"
-   - "Cava by Ganga Regency" -> "Cava by Ganga Regency"
-4. Only include dishes explicitly mentioned for that place in THAT message (or directly replying to a question about that place in context). Never invent dishes.
-5. Sentiment: "pos" for recommendations/praise ("goated", "must try", "amazing", "best", "seconded", "🔥"), "neg" for warnings/criticism ("bekar", "hated it", "terrible", "undercooked", "skip", "sub par", "average", "2/5", "don't go"), "neu" for pure questions, neutral mentions, or "okayish"/"decent"/"mid".
-6. Extract ONLY from messages listed under "TARGET MESSAGES" (do not re-extract from "CONTEXT ONLY").`;
+5. Only include dishes explicitly mentioned for that place in THAT message (or directly replying to a question about that place). Never invent dishes.
+6. Sentiment: "pos" for recommendations/praise ("goated", "must try", "amazing", "best", "seconded", "🔥", listing a spot in response to a recommendation request), "neg" for warnings/criticism ("bekar", "hated it", "terrible", "undercooked", "skip", "sub par", "average", "2/5", "don't go"), "neu" for factual/neutral mentions or "okayish"/"decent"/"mid".
+7. Extract ONLY from messages listed under "TARGET MESSAGES" (do not re-extract from "CONTEXT ONLY").`;
 
 const VERIFY_DISHES_SCHEMA: Schema = {
   type: Type.OBJECT,
@@ -218,13 +220,15 @@ export async function extractMentions(
     for (const m of result.mentions) {
       const msg = byId.get(m.messageId);
       if (!msg) continue;
-      // Deduplicate overlapping windows by messageId + canonicalName
-      const key = `${m.messageId}|${m.canonicalName.toLowerCase().trim()}`;
+      // Deduplicate overlapping windows by messageId + city + canonicalName
+      const cityKey = (m.city ?? (m.isJamshedpur ? "Jamshedpur" : "")).toLowerCase().trim();
+      const key = `${m.messageId}|${cityKey}|${m.canonicalName.toLowerCase().trim()}`;
       if (dedup.has(key)) continue;
       dedup.add(key);
 
       allMentions.push({
         ...m,
+        isJamshedpur: m.isJamshedpur || cityKey === "jamshedpur",
         date: msg.date,
         alias: msg.alias,
         text: msg.text,

@@ -6,6 +6,7 @@ import path from "path";
 loadEnvConfig(process.cwd());
 
 import { aggregatePlace } from "../lib/aggregate";
+import { getCityConfig, normalizeCityName } from "../lib/cities";
 import { EnvConfigError, requireIngestEnv } from "../lib/env";
 import {
   dominantCategory,
@@ -83,28 +84,42 @@ async function main() {
     `Extracted ${extracted.mentions.length} total place mentions (${extracted.jsrMentions.length} in Jamshedpur).`,
   );
 
-  // Group Jamshedpur mentions by canonical slug
+  // Group ALL Indian city mentions by (city, canonical slug) so chains across cities never collide
   const groups = new Map<
     string,
-    { canonicalName: string; rawNames: Set<string>; areaHints: string[]; mentions: ExtractedMention[] }
+    {
+      city: string;
+      placeSlug: string;
+      canonicalName: string;
+      rawNames: Set<string>;
+      areaHints: string[];
+      mentions: ExtractedMention[];
+    }
   >();
 
-  for (const m of extracted.jsrMentions) {
-    const slug = slugify(m.canonicalName);
-    if (!slug) continue;
-    let group = groups.get(slug);
+  for (const m of extracted.mentions) {
+    const city = normalizeCityName(m.city) ?? (m.isJamshedpur ? "Jamshedpur" : undefined);
+    if (!city) continue;
+    // Skip pure negative-only warnings from cluttering recommendations
+    const placeSlug = slugify(m.canonicalName);
+    if (!placeSlug) continue;
+    const id = city === "Jamshedpur" ? placeSlug : `${slugify(city)}-${placeSlug}`;
+
+    let group = groups.get(id);
     if (!group) {
       group = {
+        city,
+        placeSlug,
         canonicalName: m.canonicalName.trim(),
         rawNames: new Set(),
         areaHints: [],
         mentions: [],
       };
-      groups.set(slug, group);
+      groups.set(id, group);
     }
     group.rawNames.add(m.placeName.trim());
     if (m.areaHint?.trim()) group.areaHints.push(m.areaHint.trim());
-    group.mentions.push(m);
+    group.mentions.push({ ...m, city });
   }
 
   // 4. Second verification pass for high-impact places (3+ mentions)
@@ -114,25 +129,32 @@ async function main() {
   llmCacheHits += verified.llmCacheHits;
   console.log(`  Dropped ${verified.droppedCount} unsupported dish entries.`);
 
-  // 5. Resolve + Aggregate (merge by OSM type+id if two spellings resolve to same OSM node/way)
+  // 5. Resolve + Aggregate (merge by city + OSM type+id if two spellings resolve to same OSM node/way)
   const manualOverrides = loadManualLocations();
   const resolvedByOsmKey = new Map<string, Place>();
   const resolvedList: Place[] = [];
   const reviewQueue: ReviewQueueItem[] = [];
   let placesIgnored = 0;
 
-  console.log(`\nResolving ${groups.size} distinct Jamshedpur places (Nominatim <= 1 req/s + Photon fallback)...`);
+  console.log(`\nResolving ${groups.size} distinct places across Indian cities (Photon + Nominatim <= 1 req/s)...`);
 
   let resolvedCount = 0;
-  for (const [slug, group] of groups) {
+  let processedIdx = 0;
+  for (const [id, group] of groups) {
+    processedIdx++;
+    if (processedIdx % 20 === 0 || processedIdx === groups.size) {
+      process.stdout.write(`\r  Geocoding ${processedIdx}/${groups.size} (resolved: ${resolvedList.length}, queued: ${reviewQueue.length})`);
+    }
     const areaHint = group.areaHints[0];
+    const cityCfg = getCityConfig(group.city);
     const category = dominantCategory(group.mentions.map((m) => m.category));
     const resolution = await resolvePlaceLocation({
       canonicalName: group.canonicalName,
+      city: group.city,
       areaHint,
       userAgent: env.nominatimUserAgent,
-      centerLat: env.cityCenterLat,
-      centerLng: env.cityCenterLng,
+      centerLat: cityCfg?.centerLat ?? env.cityCenterLat,
+      centerLng: cityCfg?.centerLng ?? env.cityCenterLng,
       manualOverrides,
     });
 
@@ -145,9 +167,10 @@ async function main() {
       const distinctMembers = new Set(group.mentions.map((m) => m.alias)).size;
       reviewQueue.push(
         buildReviewQueueItem({
-          id: slug,
+          id,
           canonicalName: group.canonicalName,
           rawNames: Array.from(group.rawNames),
+          city: group.city,
           areaHint,
           category,
           mentions: group.mentions.length,
@@ -177,23 +200,24 @@ async function main() {
     const closedFromMentions = group.mentions.some((m) => m.isClosed);
 
     const place: Place = {
-      id: slug,
+      id,
       name: group.canonicalName,
+      city: group.city,
       area: resolution.area || areaHint,
       category,
       lat: resolution.lat,
       lng: resolution.lng,
-      address: resolution.address || `${areaHint || "Jamshedpur"}, Jharkhand`,
+      address: resolution.address || `${areaHint ? areaHint + ", " : ""}${group.city}, India`,
       ...agg.core,
       osm: resolution.osm,
       cuisine: resolution.cuisine,
       openingHours: resolution.openingHours,
-      locationSource: resolution.locationSource ?? "nominatim",
+      locationSource: resolution.locationSource ?? "photon",
       closed: resolution.closed ?? (closedFromMentions || undefined),
     };
 
-    // Merge if same OSM type+id already resolved
-    const osmKey = place.osm ? `${place.osm.type}:${place.osm.id}` : null;
+    // Merge if same city + OSM type+id already resolved
+    const osmKey = place.osm ? `${group.city}:${place.osm.type}:${place.osm.id}` : null;
     if (osmKey && resolvedByOsmKey.has(osmKey)) {
       const existing = resolvedByOsmKey.get(osmKey)!;
       existing.mentions += place.mentions;
@@ -229,11 +253,23 @@ async function main() {
     resolvedCount++;
   }
 
+  process.stdout.write("\n");
   resolvedList.sort((a, b) => b.mentions - a.mentions || a.name.localeCompare(b.name));
   reviewQueue.sort((a, b) => b.mentions - a.mentions || a.canonicalName.localeCompare(b.canonicalName));
 
+  const citiesCount: Record<string, number> = {};
+  for (const p of resolvedList) {
+    const c = p.city ?? "Jamshedpur";
+    citiesCount[c] = (citiesCount[c] ?? 0) + 1;
+  }
+
   fs.mkdirSync(PROCESSED_DIR, { recursive: true });
   fs.writeFileSync(path.join(PROCESSED_DIR, "places.json"), JSON.stringify(resolvedList, null, 2), "utf-8");
+  fs.writeFileSync(
+    path.join(PROCESSED_DIR, "chat-places.json"),
+    JSON.stringify(resolvedList, null, 2),
+    "utf-8",
+  );
   fs.writeFileSync(
     path.join(PROCESSED_DIR, "review-queue.json"),
     JSON.stringify(reviewQueue, null, 2),
@@ -254,6 +290,7 @@ async function main() {
     llmCallsMade,
     llmCacheHits,
     dateOrderDetected: parsed.dateOrder,
+    citiesCount,
   };
 
   fs.writeFileSync(path.join(PROCESSED_DIR, "stats.json"), JSON.stringify(stats, null, 2), "utf-8");
@@ -262,11 +299,12 @@ async function main() {
   console.log(`  Messages parsed     : ${stats.messagesParsed} (date order: ${stats.dateOrderDetected})`);
   console.log(`  Total mentions      : ${stats.mentionsExtracted}`);
   console.log(`  Jamshedpur mentions : ${stats.jsrMentions}`);
-  console.log(`  Places resolved     : ${stats.placesResolved}`);
+  console.log(`  Places resolved     : ${stats.placesResolved} across ${Object.keys(citiesCount).length} cities`);
   console.log(`  Places queued       : ${stats.placesUnresolved} (review at /admin/review in dev)`);
   console.log(`  Places ignored      : ${stats.placesIgnored}`);
+  console.log(`  Cities              : ${Object.entries(citiesCount).sort((a, b) => b[1] - a[1]).map(([c, n]) => `${c} (${n})`).join(", ")}`);
   console.log(`  LLM calls made      : ${stats.llmCallsMade} (cache hits: ${stats.llmCacheHits})`);
-  console.log(`  Outputs written to  : data/processed/{places,review-queue,stats}.json`);
+  console.log(`  Outputs written to  : data/processed/{places,chat-places,review-queue,stats}.json`);
 }
 
 main().catch((err) => {

@@ -87,8 +87,9 @@ export interface OsmRef {
 }
 
 export interface Place {
-  id: string; // slug of canonical name
+  id: string; // slug of canonical name (prefixed by city when not Jamshedpur)
   name: string;
+  city?: string;
   area?: string;
   category: PlaceCategory;
   lat: number;
@@ -133,6 +134,7 @@ export interface ReviewQueueItem {
   id: string;
   canonicalName: string;
   rawNames: string[];
+  city?: string;
   areaHint?: string;
   category: PlaceCategory;
   mentions: number;
@@ -144,6 +146,7 @@ export interface ReviewQueueItem {
 
 export interface ManualLocationOverride {
   name?: string;
+  city?: string;
   lat?: number;
   lng?: number;
   address?: string;
@@ -170,6 +173,7 @@ export interface IngestStats {
   llmCallsMade: number;
   llmCacheHits: number;
   dateOrderDetected: "DD/MM" | "MM/DD";
+  citiesCount?: Record<string, number>;
 }
 
 export interface SwiggyCityCoverage {

@@ -158,10 +158,10 @@ export function PlaceDetailPanel({
                 <span className="h-2 w-2 rounded-full" style={{ backgroundColor: cat.color }} />
                 {cat.label}
               </span>
-              {place.area && (
+              {(place.city || place.area) && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-700">
                   <MapPin className="h-3 w-3 text-stone-500" />
-                  {place.area}
+                  {[place.area, place.city].filter(Boolean).join(", ")}
                 </span>
               )}
               {place.groupFavourite && (
@@ -424,7 +424,7 @@ export function PlaceDetailPanel({
                     ) : (
                       <a
                         href={`https://www.swiggy.com/search?query=${encodeURIComponent(
-                          `${place.swiggy.swiggyName || place.name} Jamshedpur`,
+                          `${place.swiggy.swiggyName || place.name} ${place.city || "Jamshedpur"}`,
                         )}`}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -452,7 +452,7 @@ export function PlaceDetailPanel({
                     ) : (
                       <a
                         href={`https://www.swiggy.com/search?query=${encodeURIComponent(
-                          `${place.swiggy.swiggyName || place.name} Jamshedpur`,
+                          `${place.swiggy.swiggyName || place.name} ${place.city || "Jamshedpur"}`,
                         )}`}
                         target="_blank"
                         rel="noopener noreferrer"

@@ -1,15 +1,132 @@
 {
-  "generatedAt": "2026-12-22T08:00:10.903Z",
+  "generatedAt": "2026-12-22T16:15:46.970Z",
   "source": "snapshot",
   "coverage": [
     {
       "city": "Jamshedpur",
-      "placesChecked": 45,
-      "matchedFood": 24,
-      "matchedDineout": 20,
-      "matchedEither": 30,
-      "notOnSwiggy": 12,
-      "ambiguous": 3
+      "placesChecked": 56,
+      "matchedFood": 33,
+      "matchedDineout": 24,
+      "matchedEither": 40,
+      "notOnSwiggy": 10,
+      "ambiguous": 0
+    },
+    {
+      "city": "Kolkata",
+      "placesChecked": 11,
+      "matchedFood": 10,
+      "matchedDineout": 7,
+      "matchedEither": 10,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Bengaluru",
+      "placesChecked": 9,
+      "matchedFood": 5,
+      "matchedDineout": 2,
+      "matchedEither": 6,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Mumbai",
+      "placesChecked": 8,
+      "matchedFood": 5,
+      "matchedDineout": 2,
+      "matchedEither": 7,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Goa",
+      "placesChecked": 7,
+      "matchedFood": 5,
+      "matchedDineout": 2,
+      "matchedEither": 6,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Delhi",
+      "placesChecked": 6,
+      "matchedFood": 2,
+      "matchedDineout": 4,
+      "matchedEither": 5,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Varanasi",
+      "placesChecked": 4,
+      "matchedFood": 2,
+      "matchedDineout": 0,
+      "matchedEither": 2,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Pune",
+      "placesChecked": 3,
+      "matchedFood": 2,
+      "matchedDineout": 0,
+      "matchedEither": 2,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Hyderabad",
+      "placesChecked": 2,
+      "matchedFood": 2,
+      "matchedDineout": 0,
+      "matchedEither": 2,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Chandigarh",
+      "placesChecked": 2,
+      "matchedFood": 1,
+      "matchedDineout": 0,
+      "matchedEither": 1,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Chennai",
+      "placesChecked": 1,
+      "matchedFood": 0,
+      "matchedDineout": 0,
+      "matchedEither": 0,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Udaipur",
+      "placesChecked": 1,
+      "matchedFood": 1,
+      "matchedDineout": 0,
+      "matchedEither": 1,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Jaipur",
+      "placesChecked": 1,
+      "matchedFood": 1,
+      "matchedDineout": 0,
+      "matchedEither": 1,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
+    },
+    {
+      "city": "Ahmedabad",
+      "placesChecked": 1,
+      "matchedFood": 0,
+      "matchedDineout": 0,
+      "matchedEither": 0,
+      "notOnSwiggy": 0,
+      "ambiguous": 0
     }
   ],
   "places": {
@@ -1164,6 +1281,1628 @@
         "checkedAt": "2026-12-22T08:00:10.903Z",
         "source": "snapshot",
         "notOnSwiggy": true
+      }
+    },
+    "the-chocolate-room": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "foodId": "263185",
+        "swiggyName": "The Chocolate Room",
+        "rating": 4,
+        "totalRatings": "2.0K+",
+        "costForTwo": "₹449 for two",
+        "cuisines": [
+          "Bakery",
+          "Pizzas",
+          "Pastas",
+          "Cakes & Pastries",
+          "Chinese",
+          "Burger",
+          "Italian",
+          "dessert",
+          "Oriental"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.973,
+        "matchReason": "name=1.00, area=1.00, dist=0.90km",
+        "dineoutId": "263185",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "Flat 20% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4
+    },
+    "dasaprakash": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "dineoutId": "1249650",
+        "swiggyName": "Dasaprakash",
+        "rating": 4.3,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Bistupur",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "Flat 35% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.819,
+        "matchReason": "name=0.91, area=0.33, dist=0.10km"
+      },
+      "swiggyRating": 4.3
+    },
+    "chhappan-bhog": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "foodId": "163436",
+        "swiggyName": "New Chappan Bhog - Bistupur",
+        "rating": 4.7,
+        "totalRatings": "2.0K+",
+        "costForTwo": "₹400 for two",
+        "cuisines": [
+          "Sweets",
+          "Snacks"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.836,
+        "matchReason": "name=0.80, area=1.00, dist=1.30km"
+      },
+      "swiggyRating": 4.7
+    },
+    "aaoka-cafe": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "foodId": "1330605",
+        "swiggyName": "Aaoka",
+        "rating": 4.2,
+        "totalRatings": "11",
+        "costForTwo": "₹500 for two",
+        "cuisines": [
+          "Biryani",
+          "South Indian",
+          "Indian"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.876,
+        "matchReason": "name=1.00, area=1.00, dist=0.80km",
+        "matchedDishes": [
+          {
+            "chatDishName": "Loaded Nachos",
+            "swiggyItemName": "Loaded Nachos",
+            "menuItemId": "209261779",
+            "price": 379,
+            "isVeg": true,
+            "inStock": true,
+            "checkedAt": "2026-12-22T08:00:10.903Z"
+          }
+        ],
+        "dineoutId": "1330605",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.2,
+      "dishPrices": {
+        "loaded nachos": 379
+      }
+    },
+    "pind-balluchi-pnm": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "foodId": "973266",
+        "swiggyName": "Pind Balluchi",
+        "rating": 4.2,
+        "totalRatings": "33",
+        "costForTwo": "₹300 for two",
+        "cuisines": [
+          "North Indian"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00",
+        "dineoutId": "893116",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "Flat 20% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.2
+    },
+    "shiv-shambhu": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T08:00:10.903Z",
+        "source": "snapshot",
+        "notOnSwiggy": true
+      }
+    },
+    "alcor": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "707073",
+        "swiggyName": "Alcor - Sweet Talk",
+        "rating": 4.2,
+        "totalRatings": "293",
+        "costForTwo": "₹999 for two",
+        "cuisines": [
+          "Bakery",
+          "Ice Cream"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.746,
+        "matchReason": "name=0.82, dist=0.50km",
+        "dineoutId": "878676",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "Flat 10% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.2
+    },
+    "kolkata-peter-cat": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "4483",
+        "swiggyName": "Peter Cat",
+        "rating": 4.6,
+        "totalRatings": "24K+",
+        "costForTwo": "₹1000 for two",
+        "cuisines": [
+          "North Indian",
+          "Kebabs",
+          "Chinese",
+          "Continental",
+          "Biryani",
+          "Burgers",
+          "Sandwichs",
+          "Salads"
+        ],
+        "areaName": "Park Street",
+        "availability": "OPEN",
+        "matchScore": 0.9,
+        "matchReason": "name=1.00, area=1.00, dist=0.10km",
+        "dineoutId": "4483",
+        "locality": "Park Street",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.6
+    },
+    "kolkata-mocambo": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "4484",
+        "swiggyName": "Mocambo",
+        "rating": 4.6,
+        "totalRatings": "14K+",
+        "costForTwo": "₹1500 for two",
+        "cuisines": [
+          "Continental",
+          "Kebabs",
+          "steak",
+          "Italian",
+          "North Indian",
+          "Chinese",
+          "Salads",
+          "Beverages"
+        ],
+        "areaName": "Park Street",
+        "availability": "OPEN",
+        "matchScore": 0.9,
+        "matchReason": "name=1.00, area=1.00, dist=0.00km",
+        "dineoutId": "4484",
+        "locality": "Park Street",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.6
+    },
+    "bengaluru-pizza-bakery": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "323682",
+        "swiggyName": "The Pizza Bakery - Wood Fired Sourdough (Ad)",
+        "rating": 4.3,
+        "totalRatings": "12K+",
+        "costForTwo": "₹700 for two",
+        "cuisines": [
+          "Pizzas",
+          "Pastas",
+          "Italian",
+          "Desserts",
+          "Continental"
+        ],
+        "areaName": "Whitefield",
+        "availability": "OPEN",
+        "matchScore": 0.78,
+        "matchReason": "name=0.81, area=1.00, dist=0.00km",
+        "dineoutId": "689012",
+        "locality": "Whitefield",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.3
+    },
+    "kolkata-trincas": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "15275",
+        "swiggyName": "Trincas Restaurant (Ad)",
+        "rating": 4.6,
+        "totalRatings": "2.5K+",
+        "costForTwo": "₹500 for two",
+        "cuisines": [
+          "Indian",
+          "Chinese",
+          "Continental",
+          "Thai"
+        ],
+        "areaName": "Park Street",
+        "availability": "OPEN",
+        "matchScore": 0.804,
+        "matchReason": "name=0.88, area=1.00",
+        "dineoutId": "1132098",
+        "locality": "Park Street",
+        "offers": [],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.6
+    },
+    "hanas": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "notOnSwiggy": true
+      }
+    },
+    "kolkata-6-ballygunge-place": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "10601",
+        "swiggyName": "6 Ballygunge Place",
+        "rating": 4.7,
+        "totalRatings": "10K+",
+        "costForTwo": "₹800 for two",
+        "cuisines": [
+          "Bengali"
+        ],
+        "areaName": "Ballygunge",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00, cuisine=1.00",
+        "dineoutId": "693801",
+        "locality": "Ballygunge",
+        "offers": [
+          {
+            "title": "Flat 10% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.7
+    },
+    "mumbai-si-nonnas": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "651784",
+        "swiggyName": "Si Nonna's - The Original Sourdough Pizza (Ad)",
+        "rating": 4.3,
+        "totalRatings": "1.5K+",
+        "costForTwo": "₹1200 for two",
+        "cuisines": [
+          "Pizzas",
+          "Italian",
+          "Desserts",
+          "Bakery",
+          "Cafe"
+        ],
+        "areaName": "Parel",
+        "availability": "OPEN",
+        "matchScore": 0.749,
+        "matchReason": "name=0.72, area=1.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.3
+    },
+    "kolkata-bombastic": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "1375111",
+        "swiggyName": "Bombastic Supper Club",
+        "rating": 4.5,
+        "totalRatings": "0",
+        "costForTwo": "₹500 for two",
+        "cuisines": [
+          "Japanese",
+          "Asian",
+          "Continental",
+          "Chinese"
+        ],
+        "areaName": "Park Street",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00, dist=0.30km",
+        "dineoutId": "832168",
+        "locality": "Park Street",
+        "offers": [
+          {
+            "title": "Flat 15% off + 20% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.5
+    },
+    "goa-burger-factory": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "878976",
+        "swiggyName": "Burger Factory",
+        "rating": 4.3,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Anjuna",
+        "locality": "Anjuna",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.822,
+        "matchReason": "name=1.00, area=0.00, dist=0.00km"
+      },
+      "swiggyRating": 4.3
+    },
+    "hyderabad-chutneys": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "11176",
+        "swiggyName": "Chutneys",
+        "rating": 4.2,
+        "totalRatings": "74K+",
+        "costForTwo": "₹500 for two",
+        "cuisines": [
+          "Chinese",
+          "South Indian"
+        ],
+        "areaName": "Kukatpally",
+        "availability": "OPEN",
+        "matchScore": 0.861,
+        "matchReason": "name=1.00"
+      },
+      "swiggyRating": 4.2
+    },
+    "delhi-kwality": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "123117",
+        "swiggyName": "Kwality Restaurant",
+        "rating": 4.4,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Connaught Place",
+        "locality": "Connaught Place",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.822,
+        "matchReason": "name=1.00, area=0.00, dist=0.00km"
+      },
+      "swiggyRating": 4.4
+    },
+    "goa-mojigao": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "388149",
+        "swiggyName": "Mojigao Eco Village",
+        "rating": 4.5,
+        "totalRatings": "545",
+        "costForTwo": "₹1000 for two",
+        "cuisines": [
+          "Mediterranean",
+          "Desserts",
+          "Bakery"
+        ],
+        "areaName": "Assagao",
+        "availability": "OPEN",
+        "matchScore": 0.849,
+        "matchReason": "name=0.78, area=1.00, dist=0.00km",
+        "dineoutId": "1137200",
+        "locality": "Assagao",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.5
+    },
+    "mumbai-pomodoro": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "1445151",
+        "swiggyName": "Pomodoro - Pasta & Coffee Bar",
+        "rating": 4,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Bandra West",
+        "locality": "Bandra West",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.797,
+        "matchReason": "name=0.83, area=1.00, dist=0.00km"
+      },
+      "swiggyRating": 4
+    },
+    "ramada": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "877573",
+        "swiggyName": "Sweet Magic-By Ramada",
+        "rating": 4.3,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Bistupur",
+        "locality": "Bistupur",
+        "offers": [
+          {
+            "title": "Flat 15% off + 10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.743,
+        "matchReason": "name=0.81, dist=0.10km"
+      },
+      "swiggyRating": 4.3
+    },
+    "regal-cafe": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "116272",
+        "swiggyName": "Cafe Regal",
+        "rating": 3.9,
+        "totalRatings": "163",
+        "costForTwo": "₹350 for two",
+        "cuisines": [
+          "American",
+          "Beverages",
+          "Pastas",
+          "Italian",
+          "Continental",
+          "Healthy Food"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.861,
+        "matchReason": "name=1.00"
+      },
+      "swiggyRating": 3.9
+    },
+    "delhi-ama-cafe": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "50548",
+        "swiggyName": "AMA Cafe",
+        "rating": 4.5,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Majnu ka Tila",
+        "locality": "Majnu ka Tila",
+        "offers": [],
+        "dealTitles": [],
+        "matchScore": 0.846,
+        "matchReason": "name=1.00, area=1.00, dist=1.60km"
+      },
+      "swiggyRating": 4.5
+    },
+    "kolkata-bar-b-q": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "12456",
+        "swiggyName": "Bar-B-Q",
+        "rating": 4.6,
+        "totalRatings": "53K+",
+        "costForTwo": "₹800 for two",
+        "cuisines": [
+          "Chinese",
+          "Oriental",
+          "Pan-Asian",
+          "Indian",
+          "Kebabs",
+          "Tandoor",
+          "Seafood"
+        ],
+        "areaName": "Park Street",
+        "availability": "OPEN",
+        "matchScore": 0.95,
+        "matchReason": "name=1.00, area=1.00, dist=0.50km, cuisine=0.50",
+        "dineoutId": "1189742",
+        "locality": "Park Street",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.6
+    },
+    "delhi-big-chill": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "1131483",
+        "swiggyName": "The Big Chill",
+        "rating": 4.5,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Khan Market",
+        "locality": "Khan Market",
+        "offers": [],
+        "dealTitles": [],
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00, dist=0.20km"
+      },
+      "swiggyRating": 4.5
+    },
+    "kolkata-chai-break": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "988546",
+        "swiggyName": "Chai Break",
+        "rating": 4.3,
+        "totalRatings": "1.3K+",
+        "costForTwo": "₹350 for two",
+        "cuisines": [
+          "Pizzas",
+          "Beverages",
+          "Chinese",
+          "Cafe"
+        ],
+        "areaName": "Shibpur",
+        "availability": "OPEN",
+        "matchScore": 0.761,
+        "matchReason": "name=1.00, area=0.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.3
+    },
+    "bengaluru-chin-lung": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "1133092",
+        "swiggyName": "Chin Lung Brewery",
+        "rating": 4.6,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Kadubeesanahalli",
+        "locality": "Kadubeesanahalli",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.741,
+        "matchReason": "name=0.81, dist=0.10km"
+      },
+      "swiggyRating": 4.6
+    },
+    "delhi-gulati": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "31754",
+        "swiggyName": "Gulati",
+        "rating": 4.4,
+        "totalRatings": "8.4K+",
+        "costForTwo": "₹1000 for two",
+        "cuisines": [
+          "Mughlai",
+          "Biryani",
+          "Indian",
+          "Desserts",
+          "Lucknowi",
+          "Beverages",
+          "Kebabs"
+        ],
+        "areaName": "Pandara Road",
+        "availability": "OPEN",
+        "matchScore": 0.9,
+        "matchReason": "name=1.00, area=1.00, dist=0.30km",
+        "dineoutId": "31758",
+        "locality": "Pandara Road",
+        "offers": [],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.4
+    },
+    "kolkata-kwality": {
+      "match": {
+        "food": true,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "35170",
+        "swiggyName": "Kwality",
+        "rating": 4.3,
+        "totalRatings": "3.1K+",
+        "costForTwo": "₹1000 for two",
+        "cuisines": [
+          "Indian",
+          "Continental",
+          "Snacks"
+        ],
+        "areaName": "Park Street",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00",
+        "dineoutId": "35170",
+        "locality": "Park Street",
+        "offers": [
+          {
+            "title": "10% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": []
+      },
+      "swiggyRating": 4.3
+    },
+    "madrasi-hotel": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "109550",
+        "swiggyName": "The Madrasi Hotel",
+        "rating": 4.6,
+        "totalRatings": "8.4K+",
+        "costForTwo": "₹299 for two",
+        "cuisines": [
+          "South Indian",
+          "Thalis"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.861,
+        "matchReason": "name=1.00"
+      },
+      "swiggyRating": 4.6
+    },
+    "mumbai-nutcracker": {
+      "match": {
+        "food": false,
+        "dineout": true,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "dineoutId": "16998",
+        "swiggyName": "The Nutcracker",
+        "rating": 4.4,
+        "totalRatings": "0",
+        "costForTwo": "",
+        "cuisines": [],
+        "areaName": "Fort",
+        "locality": "Fort",
+        "offers": [
+          {
+            "title": "20% cashback",
+            "description": ""
+          }
+        ],
+        "dealTitles": [],
+        "matchScore": 0.74,
+        "matchReason": "name=1.00, area=0.00, dist=0.00km"
+      },
+      "swiggyRating": 4.4
+    },
+    "kolkata-peter-hu": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "466935",
+        "swiggyName": "Peter Hu?",
+        "rating": 4.6,
+        "totalRatings": "6.4K+",
+        "costForTwo": "₹1200 for two",
+        "cuisines": [
+          "Asian",
+          "Chinese",
+          "Pan-Asian",
+          "Sushi",
+          "Japanese",
+          "Thai",
+          "Salads",
+          "Beverages"
+        ],
+        "areaName": "Park Street",
+        "availability": "OPEN",
+        "matchScore": 0.931,
+        "matchReason": "name=1.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.6
+    },
+    "goa-purple-martini": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "varanasi-romas-cafe": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "77114",
+        "swiggyName": "Roma's Cafe Diner (Ad)",
+        "rating": 4.5,
+        "totalRatings": "27K+",
+        "costForTwo": "₹700 for two",
+        "cuisines": [
+          "Cafe",
+          "Continental",
+          "North Indian"
+        ],
+        "areaName": "Lanka",
+        "availability": "OPEN",
+        "matchScore": 0.821,
+        "matchReason": "name=0.78, area=1.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.5
+    },
+    "shawarmajaan": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "1094528",
+        "swiggyName": "Shawarmajaan",
+        "rating": 4.4,
+        "totalRatings": "415",
+        "costForTwo": "₹200 for two",
+        "cuisines": [
+          "Kebabs",
+          "Fast Food",
+          "Snacks",
+          "American",
+          "Healthy Food",
+          "Desserts",
+          "Beverages"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.976,
+        "matchReason": "name=1.00, area=1.00, dist=0.90km, cuisine=1.00"
+      },
+      "swiggyRating": 4.4
+    },
+    "goa-thalassa": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "791459",
+        "swiggyName": "Thalassa",
+        "rating": 4.6,
+        "totalRatings": "372",
+        "costForTwo": "₹2000 for two",
+        "cuisines": [
+          "Greek",
+          "Mediterranean",
+          "Italian-American",
+          "Fast Food",
+          "Snacks",
+          "Desserts"
+        ],
+        "areaName": "Siolim",
+        "availability": "OPEN",
+        "matchScore": 0.795,
+        "matchReason": "name=1.00, area=0.00"
+      },
+      "swiggyRating": 4.6
+    },
+    "delhi-the-big-chill-cafe": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "chennai-a2b": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "goa-baba-au-rhum": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "279921",
+        "swiggyName": "Baba Au Rhum",
+        "rating": 4.5,
+        "totalRatings": "237",
+        "costForTwo": "₹800 for two",
+        "cuisines": [
+          "French",
+          "Italian",
+          "Pizzas"
+        ],
+        "areaName": "Baga",
+        "availability": "UNAVAILABLE - AT YOUR LOCATION",
+        "matchScore": 0.795,
+        "matchReason": "name=1.00, area=0.00"
+      },
+      "swiggyRating": 4.5
+    },
+    "bengaluru-benne": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "bengaluru-bobs-bar": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "1368540",
+        "swiggyName": "Bob's Bar",
+        "rating": 4.2,
+        "totalRatings": "491",
+        "costForTwo": "₹600 for two",
+        "cuisines": [
+          "Cafe",
+          "Biryani",
+          "South Indian",
+          "Indian"
+        ],
+        "areaName": "Whitefield",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, dist=0.10km"
+      },
+      "swiggyRating": 4.2
+    },
+    "bombay-brew-cafe": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "1081851",
+        "swiggyName": "Bombay Brew Cafe",
+        "rating": 4.3,
+        "totalRatings": "34",
+        "costForTwo": "₹350 for two",
+        "cuisines": [
+          "Pizzas",
+          "Pastas",
+          "Continental",
+          "Bakery",
+          "Italian",
+          "Burgers",
+          "Beverages"
+        ],
+        "areaName": "Bistupur",
+        "availability": "OPEN",
+        "matchScore": 0.94,
+        "matchReason": "name=1.00, dist=0.10km, cuisine=0.50"
+      },
+      "swiggyRating": 4.3
+    },
+    "mumbai-boojee-cafe": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "208441",
+        "swiggyName": "Boojee Cafe",
+        "rating": 4.6,
+        "totalRatings": "20K+",
+        "costForTwo": "₹800 for two",
+        "cuisines": [
+          "Cafe",
+          "Beverages",
+          "Continental",
+          "Desserts",
+          "Healthy Food",
+          "Burgers",
+          "Keto"
+        ],
+        "areaName": "Bandra West",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.6
+    },
+    "bengaluru-brooks-and-bonds-brewery": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "hyderabad-cafe-bahar": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "1130889",
+        "swiggyName": "Bahar Cafe",
+        "rating": 4,
+        "totalRatings": "63",
+        "costForTwo": "₹700 for two",
+        "cuisines": [
+          "South Indian"
+        ],
+        "areaName": "Ameerpet",
+        "availability": "OPEN",
+        "matchScore": 0.861,
+        "matchReason": "name=1.00"
+      },
+      "swiggyRating": 4
+    },
+    "goa-caravela": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "77004",
+        "swiggyName": "Caravela Cafe and Bistro",
+        "rating": 4.6,
+        "totalRatings": "2.8K+",
+        "costForTwo": "₹550 for two",
+        "cuisines": [
+          "Cafe",
+          "Goan",
+          "Snacks",
+          "Pizzas",
+          "Beverages"
+        ],
+        "areaName": "Panaji",
+        "availability": "CLOSED - FOR TODAY",
+        "matchScore": 0.761,
+        "matchReason": "name=1.00, area=0.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.6
+    },
+    "bengaluru-chianti": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "110038",
+        "swiggyName": "Chianti",
+        "rating": 4.4,
+        "totalRatings": "2.9K+",
+        "costForTwo": "₹1250 for two",
+        "cuisines": [
+          "Italian",
+          "Pizzas",
+          "Salads",
+          "Pastas",
+          "Desserts"
+        ],
+        "areaName": "Indiranagar",
+        "availability": "OPEN",
+        "matchScore": 0.95,
+        "matchReason": "name=1.00, area=1.00, dist=0.30km, cuisine=0.50"
+      },
+      "swiggyRating": 4.4
+    },
+    "goa-cremeux": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "77888",
+        "swiggyName": "Cremeux",
+        "rating": 4.4,
+        "totalRatings": "9.3K+",
+        "costForTwo": "₹400 for two",
+        "cuisines": [
+          "Cakes",
+          "Cake",
+          "pizza",
+          "Bakery",
+          "Pastas",
+          "sandwich",
+          "Desserts",
+          "Italian",
+          "Beverages",
+          "Cakes & Pastries"
+        ],
+        "areaName": "Panjim",
+        "availability": "OPEN",
+        "matchScore": 0.976,
+        "matchReason": "name=1.00, area=1.00, dist=0.70km, cuisine=1.00"
+      },
+      "swiggyRating": 4.4
+    },
+    "delhi-indian-coffee-house": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "1100723",
+        "swiggyName": "House Of Pan Indian",
+        "rating": 4.3,
+        "totalRatings": "262",
+        "costForTwo": "₹350 for two",
+        "cuisines": [
+          "Indian"
+        ],
+        "areaName": "Connaught Place",
+        "availability": "OPEN",
+        "matchScore": 0.845,
+        "matchReason": "name=0.81, area=1.00, dist=1.30km"
+      },
+      "swiggyRating": 4.3
+    },
+    "mumbai-izumi": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "368725",
+        "swiggyName": "Izumi",
+        "rating": 4.5,
+        "totalRatings": "4.1K+",
+        "costForTwo": "₹2500 for two",
+        "cuisines": [
+          "Japanese"
+        ],
+        "areaName": "Bandra West",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00, area=1.00, cuisine=1.00"
+      },
+      "swiggyRating": 4.5
+    },
+    "mumbai-kala-ghoda-cafe": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "pune-kayani-bakery": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "varanasi-kerala-cafe": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "udaipur-khamma-ghani-restaurant": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "75158",
+        "swiggyName": "Khamma Ghani Restaurant",
+        "rating": 4.1,
+        "totalRatings": "301",
+        "costForTwo": "₹1000 for two",
+        "cuisines": [
+          "North Indian"
+        ],
+        "areaName": "Pichola",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00"
+      },
+      "swiggyRating": 4.1
+    },
+    "kolkata-kusum-rolls": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "varanasi-ming-garden": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "77893",
+        "swiggyName": "Ming Garden",
+        "rating": 4.3,
+        "totalRatings": "10K+",
+        "costForTwo": "₹500 for two",
+        "cuisines": [
+          "Chinese",
+          "Fast Food",
+          "Desserts",
+          "Thalis"
+        ],
+        "areaName": "Lanka",
+        "availability": "OPEN",
+        "matchScore": 0.766,
+        "matchReason": "name=1.00, area=0.00, dist=0.70km, cuisine=0.50"
+      },
+      "swiggyRating": 4.3
+    },
+    "bengaluru-nagarjuna": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "chandigarh-ovenfresh": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "chandigarh-pal-dhaba": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "69699",
+        "swiggyName": "Pal Dhaba (151-152) (Ad)",
+        "rating": 4,
+        "totalRatings": "11K+",
+        "costForTwo": "₹400 for two",
+        "cuisines": [
+          "Chinese",
+          "Punjabi",
+          "Thalis",
+          "Fast Food"
+        ],
+        "areaName": "Sector 28",
+        "availability": "OPEN",
+        "matchScore": 0.776,
+        "matchReason": "name=0.80, area=1.00, dist=0.10km"
+      },
+      "swiggyRating": 4
+    },
+    "bengaluru-pasta-street": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "398713",
+        "swiggyName": "Pasta Street",
+        "rating": 4.2,
+        "totalRatings": "4.9K+",
+        "costForTwo": "₹900 for two",
+        "cuisines": [
+          "Italian",
+          "Pastas",
+          "Pizzas",
+          "Desserts"
+        ],
+        "areaName": "Jayanagar",
+        "availability": "OPEN",
+        "matchScore": 0.861,
+        "matchReason": "name=1.00"
+      },
+      "swiggyRating": 4.2
+    },
+    "mumbai-persian-darbar": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "1611",
+        "swiggyName": "Persian Darbar",
+        "rating": 4.3,
+        "totalRatings": "50K+",
+        "costForTwo": "₹500 for two",
+        "cuisines": [
+          "North Indian",
+          "Biryani",
+          "Mughlai",
+          "Kebabs",
+          "Seafood",
+          "Chinese",
+          "Desserts",
+          "Beverages"
+        ],
+        "areaName": "Marol",
+        "availability": "OPEN",
+        "matchScore": 0.816,
+        "matchReason": "name=1.00, area=0.00, dist=0.70km, cuisine=1.00"
+      },
+      "swiggyRating": 4.3
+    },
+    "kolkata-piccadilly-square": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "13989",
+        "swiggyName": "Piccadilly Square",
+        "rating": 4.3,
+        "totalRatings": "8.0K+",
+        "costForTwo": "₹800 for two",
+        "cuisines": [
+          "Continental",
+          "Desserts",
+          "Italian",
+          "Mediterranean",
+          "Beverages"
+        ],
+        "areaName": "South Kolkata",
+        "availability": "OPEN",
+        "matchScore": 1,
+        "matchReason": "name=1.00"
+      },
+      "swiggyRating": 4.3
+    },
+    "varanasi-pizzeria-vatika": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "pune-sante-spa-cuisine": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "37006",
+        "swiggyName": "Sante Spa Cuisine",
+        "rating": 4.3,
+        "totalRatings": "2.5K+",
+        "costForTwo": "₹800 for two",
+        "cuisines": [
+          "Pizzas",
+          "Salads",
+          "healthy",
+          "Asian"
+        ],
+        "areaName": "Koregaon Park",
+        "availability": "OPEN",
+        "matchScore": 0.796,
+        "matchReason": "name=1.00, area=0.00, dist=0.70km"
+      },
+      "swiggyRating": 4.3
+    },
+    "bengaluru-toit": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "263261",
+        "swiggyName": "Toit",
+        "rating": 4.5,
+        "totalRatings": "5.0K+",
+        "costForTwo": "₹1000 for two",
+        "cuisines": [
+          "American",
+          "Italian",
+          "Pastas",
+          "Pizzas"
+        ],
+        "areaName": "Indiranagar",
+        "availability": "OPEN",
+        "matchScore": 0.943,
+        "matchReason": "name=1.00, area=1.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.5
+    },
+    "pune-toscano": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "313925",
+        "swiggyName": "Toscano",
+        "rating": 4.2,
+        "totalRatings": "4.7K+",
+        "costForTwo": "₹1200 for two",
+        "cuisines": [
+          "Italian"
+        ],
+        "areaName": "Koregaon Park",
+        "availability": "OPEN",
+        "matchScore": 0.795,
+        "matchReason": "name=1.00, area=0.00"
+      },
+      "swiggyRating": 4.2
+    },
+    "jaipur-town-coffee": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "306556",
+        "swiggyName": "Town Coffee",
+        "rating": 4.4,
+        "totalRatings": "1.0K+",
+        "costForTwo": "₹200 for two",
+        "cuisines": [
+          "Cafe",
+          "Italian",
+          "Bakery",
+          "Indian",
+          "Beverages",
+          "Juices"
+        ],
+        "areaName": "Malviya Nagar",
+        "availability": "OPEN",
+        "matchScore": 0.931,
+        "matchReason": "name=1.00, cuisine=0.50"
+      },
+      "swiggyRating": 4.4
+    },
+    "unplugged": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "mumbai-yauatcha": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "266184",
+        "swiggyName": "Yauatcha",
+        "rating": 4.5,
+        "totalRatings": "2.1K+",
+        "costForTwo": "₹2000 for two",
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Seafood",
+          "Desserts"
+        ],
+        "areaName": "Bandra East",
+        "availability": "OPEN",
+        "matchScore": 0.79,
+        "matchReason": "name=1.00, area=0.00, dist=0.10km, cuisine=0.50"
+      },
+      "swiggyRating": 4.5
+    },
+    "ahmedabad-zen-cafe": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "boulevard-hotel": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
+      }
+    },
+    "kfc": {
+      "match": {
+        "food": true,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot",
+        "foodId": "126738",
+        "swiggyName": "KFC",
+        "rating": 4.4,
+        "totalRatings": "13K+",
+        "costForTwo": "₹400 for two",
+        "cuisines": [
+          "Burgers",
+          "Fast Food",
+          "Rolls & Wraps"
+        ],
+        "areaName": "Sakchi",
+        "availability": "OPEN",
+        "matchScore": 0.968,
+        "matchReason": "name=1.00, dist=0.80km, cuisine=0.50"
+      },
+      "swiggyRating": 4.4
+    },
+    "patiala-peg": {
+      "match": {
+        "food": false,
+        "dineout": false,
+        "checkedAt": "2026-12-22T16:15:46.970Z",
+        "source": "snapshot"
       }
     }
   }
